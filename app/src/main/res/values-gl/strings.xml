@@ -605,7 +605,7 @@
     <string name="settings_background_updates_refresh_title">Frecuencia de actualización</string>
     <string name="settings_background_updates_refresh_never">Xamais</string>
     <string name="settings_background_updates_refresh_never_warning1">Ao desactivar as actualizacións en segundo plano, deixarás de recibir notificacións de alertas ou precipitacións. Os widgets non se actualizarán ata que abras a aplicación.</string>
-    <string name="settings_background_updates_refresh_never_warning2">O proceso de actualización en segundo plano é lixeiro: só actualiza a túa primeira localización segundo a frecuencia que elixas, e as localizacións secundarias só se actualizan unha vez ao día se as necesitas. É eficiente en consumo de batería e non debería superar os %d MB de consumo de datos ao mes.</string>
+    <string name="settings_background_updates_refresh_never_warning2">O proceso de actualización en segundo plano é lixeiro: só actualiza a túa primeira localización segundo a frecuencia que elixas, e as localizacións secundarias só se actualizan unha vez ao día se as precisas. É eficiente en consumo de batería e non debería superar os %d MB de consumo de datos ao mes.</string>
     <string name="settings_background_updates_refresh_never_warning3">Considera usar unha frecuencia de actualización menos frecuente no canto de desactivar as actualizacións en segundo plano; se non, preme “Continuar” se aínda queres seguir adiante.</string>
     <string name="settings_background_updates_refresh_skip_when_battery_low">Saltar cando a batería estea baixa</string>
     <string name="settings_background_updates_section_troubleshoot">Solucionar problemas</string>
