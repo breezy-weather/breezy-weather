@@ -1,4 +1,4 @@
-Breezy Weather estas funkciriĉa, libera kaj malfermitkoda veteraplikaĵo laŭ Material 3 Expressive, kun bone pripensitaj bildigoj. Ĝi subtenas prognozojn, realtempajn veterkondiĉojn, tujprognozojn, aerkvaliton, polenon kaj atentigojn el pli ol 50 veterfontoj, kiel ekzemple NWS, Met Office UK, Met Éireann, ECCC kaj Open-Meteo.
+Breezy Weather estas funkciriĉa, libera kaj malfermitkoda veteraplikaĵo laŭ Material 3 Expressive, kun bone pripensitaj bildigoj. Ĝi subtenas prognozojn, realtempajn veterkondiĉojn, tujprognozojn, aerkvaliton, polenon kaj atentigojn el pli ol 50 veterfontoj, kiel ekzemple Open-Meteo.
 
 <b>Funkcioj</b>
 
