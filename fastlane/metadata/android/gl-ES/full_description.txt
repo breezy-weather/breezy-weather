@@ -1,4 +1,4 @@
-Breezy Weather é unha aplicación meteorolóxica gratuíta e de código aberto, rica en funcionalidades e baseada no deseño Material 3 Expressive. Conta con visualizacións moi ben pensadas e ofrece predicións, condicións meteorolóxicas en tempo real, predicións a moi curto prazo (*nowcasting*), calidade do aire, información sobre pole e alertas, todo isto a partir de máis de 50 fontes meteorolóxicas, como o NWS, o Met Office do Reino Unido, Met Éireann, o ECCC e Open-Meteo.
+Breezy Weather é unha aplicación meteorolóxica gratuíta e de código aberto, rica en funcionalidades e baseada no deseño Material 3 Expressive. Conta con visualizacións moi ben pensadas e ofrece predicións, condicións meteorolóxicas en tempo real, predicións a moi curto prazo (*nowcasting*), calidade do aire, información sobre pole e alertas, todo isto a partir de máis de 50 fontes meteorolóxicas, como o AEMET, o IPMA e Open-Meteo.
 
 <b>Características</b>
 
