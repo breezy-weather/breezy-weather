@@ -1,4 +1,4 @@
-Breezy Weather е бесплатна апликација за временска прогноза со отворен код, богата со функции, во стилот Material 3 Expressive, со добро осмислени визуелизации. Нуди прогноза, моментални временски услови, прогноза од минута во минута, квалитет на воздух, полен и предупредувања од повеќе од 50 извори на податоци за времето, како NWS, Met Office UK, Met Éireann, ECCC и Open-Meteo.
+Breezy Weather е бесплатна апликација за временска прогноза со отворен код, богата со функции, во стилот Material 3 Expressive, со добро осмислени визуелизации. Нуди прогноза, моментални временски услови, прогноза од минута во минута, квалитет на воздух, полен и предупредувања од повеќе од 50 извори на податоци за времето, како Open-Meteo.
 
 <b>Функции</b>
 
@@ -39,8 +39,8 @@ Breezy Weather е бесплатна апликација за временск�
 - Складирање (READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE): помага при поставување на временскиот тапет во живо и/или виџетите на некои уреди
 - Плочка (EXPAND_STATUS_BAR): овозможува отворање на апликацијата од „Брзи поставки“
 
-<b>Лиценца</b>
+<b>License</b>
 
 - GNU Lesser General Public License v3.0
-- Оваа лиценца не дава никакви права врз заштитните знаци, услужните знаци или логоата на кој било придонесувач.
-- Лажното претставување на потеклото на тој материјал е забрането, а изменетите верзии на таков материјал мора на разумен начин да бидат означени како различни од оригиналната верзија.
+- This License does not grant any rights in the trademarks, service marks, or logos of any Contributor.
+- Misrepresentation of the origin of that material is prohibited, and modified versions of such material must be marked in reasonable ways as different from the original version.
