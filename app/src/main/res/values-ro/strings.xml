@@ -195,8 +195,8 @@
     <string name="settings_color_light">Luminoasă</string>
     <string name="settings_color_grey">Gri</string>
     <string name="settings_color_dark">Întunecată</string>
-    <string name="settings_color_day_always">Zi</string>
-    <string name="settings_color_night_always">Noapte</string>
+    <string name="settings_color_day_always">Întotdeauna ziua</string>
+    <string name="settings_color_night_always">Întotdeauna noaptea</string>
     <string name="settings_none">Niciunul</string>
     <string name="settings_color_day_night">Zi / Noapte</string>
     <string name="widget_style_rectangle">Dreptunghi</string>
