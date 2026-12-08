@@ -32,6 +32,7 @@
 - MET IE - Fix icons sometimes being wrongly shown as thunderstorms
 - MET IE - Fix failure when only used as an alert source
 - MET Norway - Add wind gusts
+- NWS - Fix “Outdated data” error for some oversea territories when used as a current source
 - Open-Meteo - Update selectable weather models
 - PAGASA - No longer find a more distant station when one is outdated: will now consistently use the same station and report an outdated data error instead
 - Pollen Information - Add missing pollens: ash, chestnut, linden, plantain, sorrel
