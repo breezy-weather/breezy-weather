@@ -147,7 +147,7 @@ fun AppearanceSettingsScreen(
                             .alpha(0.5f)
                             .clickable {
                                 SnackbarHelper.showSnackbar(
-                                    context.getString(R.string.settings_appearance_date_format_description)
+                                    context.getString(R.string.settings_appearance_date_format_tip)
                                 )
                             }
                             .padding(PaddingValues(vertical = 8.dp)),
@@ -173,7 +173,7 @@ fun AppearanceSettingsScreen(
                                 Text(
                                     text = stringResource(
                                         R.string.parenthesis,
-                                        context.getString(R.string.settings_regional_preference),
+                                        context.getString(R.string.settings_appearance_date_format_description),
                                         (
                                             currentLanguage
                                                 .takeIf { it.isNotEmpty() }

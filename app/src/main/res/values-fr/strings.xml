@@ -597,6 +597,7 @@
     <string name="settings_appearance_language_title">Langue</string>
     <string name="settings_appearance_date_format">Format de date</string>
     <string name="settings_appearance_date_format_description">Suit toujours votre préférence régionale</string>
+    <string name="settings_appearance_date_format_tip">Modifiez la langue pour changer le format de la date</string>
     <string name="settings_appearance_calendar_title">Calendrier alternatif</string>
     <string name="settings_appearance_dark_mode_title">Mode sombre de l’application</string>
     <string name="settings_appearance_dark_mode_custom">Mode sombre de %1$s à %2$s</string>
