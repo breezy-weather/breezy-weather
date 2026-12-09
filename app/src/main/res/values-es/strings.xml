@@ -818,4 +818,7 @@
     <string name="settings_main_background_title">Fondo basado en el tiempo</string>
     <string name="settings_weather_source_no_longer_exists">%s (ya no existe)</string>
     <string name="action_reset_to_default">Restablecer a los valores predeterminados</string>
+    <string name="settings_appearance_date_format">Formato de fecha</string>
+    <string name="settings_appearance_date_format_description">Sigue siempre tu preferencia regional</string>
+    <string name="settings_appearance_date_format_tip">Cambia tu idioma para cambiar el formato de fecha</string>
 </resources>
