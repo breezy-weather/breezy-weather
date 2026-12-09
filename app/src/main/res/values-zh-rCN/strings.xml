@@ -870,4 +870,5 @@
     <string name="action_reset_to_default">重置为默认</string>
     <string name="settings_appearance_date_format">日期格式</string>
     <string name="settings_appearance_date_format_description">始终和区域选项保持一致</string>
+    <string name="settings_appearance_date_format_tip">更改语言来更改日期格式</string>
 </resources>
