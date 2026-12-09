@@ -780,4 +780,6 @@
     <string name="common_weather_text_drifting_snow">Neve arrastrada polo vento</string>
     <string name="settings_weather_source_no_longer_exists">%s (xa non existe)</string>
     <string name="action_reset_to_default">Restabelecer a configuración predeterminada</string>
+    <string name="settings_appearance_date_format">Formato da data</string>
+    <string name="settings_appearance_date_format_description">Sempre segue a túa preferencia rexional</string>
 </resources>
