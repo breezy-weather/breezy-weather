@@ -868,4 +868,6 @@
     <string name="settings_main_background_title">基于天气的背景</string>
     <string name="settings_weather_source_no_longer_exists">%s（不再存在）</string>
     <string name="action_reset_to_default">重置为默认</string>
+    <string name="settings_appearance_date_format">日期格式</string>
+    <string name="settings_appearance_date_format_description">始终和区域选项保持一致</string>
 </resources>
