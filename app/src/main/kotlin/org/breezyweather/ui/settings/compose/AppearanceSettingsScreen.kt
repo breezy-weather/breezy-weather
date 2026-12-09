@@ -20,12 +20,17 @@ import android.app.Activity
 import android.app.UiModeManager
 import android.content.Context
 import android.os.Build
+import androidx.appcompat.app.AppCompatDelegate
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -38,10 +43,13 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.input.nestedscroll.nestedScroll
@@ -53,6 +61,7 @@ import androidx.compose.ui.unit.dp
 import org.breezyweather.BreezyWeather
 import org.breezyweather.BuildConfig
 import org.breezyweather.R
+import org.breezyweather.common.extensions.capitalize
 import org.breezyweather.common.extensions.currentLocale
 import org.breezyweather.common.extensions.getFormattedTime
 import org.breezyweather.common.extensions.is12Hour
@@ -62,9 +71,11 @@ import org.breezyweather.common.extensions.uiModeManager
 import org.breezyweather.common.options.DarkMode
 import org.breezyweather.common.options.DarkModeLocation
 import org.breezyweather.common.utils.helpers.IntentHelper
+import org.breezyweather.common.utils.helpers.SnackbarHelper
 import org.breezyweather.domain.settings.SettingsManager
 import org.breezyweather.ui.common.composables.AlertDialogLink
 import org.breezyweather.ui.common.composables.AlertDialogNoPadding
+import org.breezyweather.ui.common.widgets.Material3ExpressiveCardListItem
 import org.breezyweather.ui.common.widgets.Material3Scaffold
 import org.breezyweather.ui.common.widgets.generateCollapsedScrollBehavior
 import org.breezyweather.ui.common.widgets.insets.FitStatusBarTopAppBar
@@ -84,6 +95,7 @@ import org.breezyweather.ui.settings.preference.smallSeparatorItem
 import org.breezyweather.ui.settings.preference.switchPreferenceItem
 import org.breezyweather.ui.theme.resource.ResourcesProviderFactory
 import org.breezyweather.ui.theme.resource.providers.ResourceProvider
+import java.util.Locale
 
 @Composable
 fun AppearanceSettingsScreen(
@@ -94,6 +106,9 @@ fun AppearanceSettingsScreen(
     modifier: Modifier = Modifier,
 ) {
     val scrollBehavior = generateCollapsedScrollBehavior()
+    val currentLanguage by remember {
+        mutableStateOf(AppCompatDelegate.getApplicationLocales().get(0)?.toLanguageTag() ?: "")
+    }
 
     Material3Scaffold(
         modifier = modifier.nestedScroll(scrollBehavior.nestedScrollConnection),
@@ -113,8 +128,69 @@ fun AppearanceSettingsScreen(
             listPreferenceItem(R.string.settings_appearance_language_title) { id ->
                 LanguagePreferenceView(
                     titleId = id,
+                    currentLanguage = currentLanguage,
                     isFirst = true
                 )
+            }
+            smallSeparatorItem()
+            listPreferenceItem(R.string.settings_appearance_date_format) { id ->
+                Material3ExpressiveCardListItem(
+                    elevation = 0.dp,
+                    isFirst = false,
+                    isLast = false
+                ) {
+                    ListItem(
+                        colors = ListItemDefaults.colors(),
+                        tonalElevation = 0.dp,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .alpha(0.5f)
+                            .clickable {
+                                SnackbarHelper.showSnackbar(
+                                    context.getString(R.string.settings_appearance_date_format_description)
+                                )
+                            }
+                            .padding(PaddingValues(vertical = 8.dp)),
+                        headlineContent = {
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
+                                Column(
+                                    modifier = Modifier.weight(1f)
+                                ) {
+                                    Text(
+                                        text = stringResource(id),
+                                        color = MaterialTheme.colorScheme.onSurface,
+                                        style = MaterialTheme.typography.titleMedium
+                                    )
+                                }
+                            }
+                        },
+                        supportingContent = {
+                            Column {
+                                Spacer(modifier = Modifier.height(dimensionResource(R.dimen.small_margin)))
+                                Text(
+                                    text = stringResource(
+                                        R.string.parenthesis,
+                                        context.getString(R.string.settings_regional_preference),
+                                        (
+                                            currentLanguage
+                                                .takeIf { it.isNotEmpty() }
+                                                ?.let {
+                                                    Locale.forLanguageTag(it)
+                                                } ?: context.resources.configuration.locales[0]
+                                            ).let {
+                                            it.getDisplayName(it).capitalize(it)
+                                        }
+                                    ),
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                    style = MaterialTheme.typography.bodyMedium
+                                )
+                            }
+                        }
+                    )
+                }
             }
             smallSeparatorItem()
             clickablePreferenceItem(R.string.settings_units) { id ->

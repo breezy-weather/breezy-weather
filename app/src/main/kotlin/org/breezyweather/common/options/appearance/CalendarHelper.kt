@@ -18,15 +18,12 @@ package org.breezyweather.common.options.appearance
 
 import android.content.Context
 import android.icu.util.ULocale
-import android.os.Build
-import androidx.annotation.RequiresApi
 import androidx.core.text.util.LocalePreferences
 import kotlinx.collections.immutable.ImmutableList
 import kotlinx.collections.immutable.toImmutableList
 import org.breezyweather.R
 import org.breezyweather.common.extensions.capitalize
 import org.breezyweather.common.extensions.currentLocale
-import org.breezyweather.common.utils.helpers.LogHelper
 import org.breezyweather.domain.settings.SettingsManager
 import java.util.Locale
 
@@ -115,7 +112,6 @@ object CalendarHelper {
     }
 
     private fun getCalendarPreferenceForLocale(locale: Locale): String {
-        LogHelper.log(msg = "${locale.language}")
         return with(locale) {
             when {
                 arrayOf("CN", "HK", "MO", "TW").any { country.equals(it, ignoreCase = true) } ||

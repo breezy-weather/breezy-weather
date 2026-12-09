@@ -417,15 +417,13 @@ internal fun RadioButton(
 @Composable
 fun LanguagePreferenceView(
     @StringRes titleId: Int,
+    currentLanguage: String,
     isFirst: Boolean = false,
     isLast: Boolean = false,
 ) {
     val context = LocalContext.current
 
     val langs = remember { LocaleHelper.getLangs(context) }
-    val currentLanguage by remember {
-        mutableStateOf(AppCompatDelegate.getApplicationLocales().get(0)?.toLanguageTag() ?: "")
-    }
 
     ListPreferenceViewWithCard(
         title = stringResource(titleId),
