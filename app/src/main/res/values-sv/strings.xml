@@ -780,4 +780,7 @@
     <string name="settings_main_background_title">Väderbaserad bakgrund</string>
     <string name="settings_weather_source_no_longer_exists">%s (finns inte längre)</string>
     <string name="action_reset_to_default">Återställ till standard</string>
+    <string name="settings_appearance_date_format">Datumformat</string>
+    <string name="settings_appearance_date_format_description">Följer alltid dina regionala preferenser</string>
+    <string name="settings_appearance_date_format_tip">Ändra språk för att ändra datumformat</string>
 </resources>
