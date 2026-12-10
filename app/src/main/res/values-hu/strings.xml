@@ -788,4 +788,5 @@
     <string name="action_reset_to_default">Visszaállítás alapértelmezésre</string>
     <string name="settings_appearance_date_format">Dátumformátum</string>
     <string name="settings_appearance_date_format_description">Saját területi beállítások követése</string>
+    <string name="settings_appearance_date_format_tip">A nyelv megváltoztatásával módosíthatja a dátumformátumot</string>
 </resources>
