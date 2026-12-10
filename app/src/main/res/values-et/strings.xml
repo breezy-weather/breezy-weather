@@ -784,4 +784,5 @@
     <string name="action_reset_to_default">Lähtesta vaikimisi väärtusteks</string>
     <string name="settings_appearance_date_format">Kuupäevavorming</string>
     <string name="settings_appearance_date_format_description">Järgib alati sinu valitud piirkonna seadistusi</string>
+    <string name="settings_appearance_date_format_tip">Kuupäevavormingu muutmiseks palun muuda rakenduse keelt</string>
 </resources>
