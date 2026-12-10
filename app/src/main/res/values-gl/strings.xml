@@ -782,4 +782,5 @@
     <string name="action_reset_to_default">Restabelecer a configuración predeterminada</string>
     <string name="settings_appearance_date_format">Formato da data</string>
     <string name="settings_appearance_date_format_description">Sempre segue a túa preferencia rexional</string>
+    <string name="settings_appearance_date_format_tip">Cambia o teu idioma para cambiar o formato da data</string>
 </resources>
