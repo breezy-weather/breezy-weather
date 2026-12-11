@@ -798,4 +798,7 @@
     <string name="settings_main_background_title">Pozadí založené na počasí</string>
     <string name="settings_weather_source_no_longer_exists">%s (již neexistuje)</string>
     <string name="action_reset_to_default">Resetovat na výchozí</string>
+    <string name="settings_appearance_date_format">Formát data</string>
+    <string name="settings_appearance_date_format_description">Vždy se řídí vašimi regionálními nastaveními</string>
+    <string name="settings_appearance_date_format_tip">Změňte svůj jazyk, chcete-li změnit formát data</string>
 </resources>
