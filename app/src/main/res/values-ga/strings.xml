@@ -780,4 +780,7 @@
     <string name="settings_main_background_title">Cúlra bunaithe ar an aimsir</string>
     <string name="settings_weather_source_no_longer_exists">%s (níl sé ann a thuilleadh)</string>
     <string name="action_reset_to_default">Athshocraigh go réamhshocraithe</string>
+    <string name="settings_appearance_date_format">Formáid dáta</string>
+    <string name="settings_appearance_date_format_description">Leanann sé do rogha réigiúnach i gcónaí</string>
+    <string name="settings_appearance_date_format_tip">Athraigh do theanga chun formáid an dáta a athrú</string>
 </resources>
