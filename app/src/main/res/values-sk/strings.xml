@@ -780,4 +780,7 @@
     <string name="settings_main_background_title">Pozadie podľa počasia</string>
     <string name="settings_weather_source_no_longer_exists">%s (už neexistuje)</string>
     <string name="action_reset_to_default">Resetovať na predvolené</string>
+    <string name="settings_appearance_date_format">Formát dátumu</string>
+    <string name="settings_appearance_date_format_description">Vždy sa riadi vašimi regionálnymi nastaveniami</string>
+    <string name="settings_appearance_date_format_tip">Zmeňte svoj jazyk, aby ste zmenili formát dátumu</string>
 </resources>
