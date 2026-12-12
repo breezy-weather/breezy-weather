@@ -788,4 +788,5 @@
     <string name="settings_main_background_title">Hava durumuna göre arka plan</string>
     <string name="settings_weather_source_no_longer_exists">%s (artık yok)</string>
     <string name="action_reset_to_default">Varsayılana sıfırla</string>
+    <string name="settings_appearance_date_format">Tarih formatı</string>
 </resources>
