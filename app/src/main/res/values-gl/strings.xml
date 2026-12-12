@@ -278,7 +278,7 @@
     <string name="common_weather_text_rain_heavy">Chuzos de punta</string>
     <string name="common_weather_text_rain_showers_light">Chuvascada miúda</string>
     <string name="common_weather_text_snow">Neve</string>
-    <string name="common_weather_text_mist">Bruna</string>
+    <string name="common_weather_text_mist">Brétema</string>
     <string name="common_weather_text_dry">Seco</string>
     <string name="common_weather_text_humid">Húmido</string>
     <string name="common_weather_text_frost">Xeada</string>
@@ -780,4 +780,7 @@
     <string name="common_weather_text_drifting_snow">Neve arrastrada polo vento</string>
     <string name="settings_weather_source_no_longer_exists">%s (xa non existe)</string>
     <string name="action_reset_to_default">Restabelecer a configuración predeterminada</string>
+    <string name="settings_appearance_date_format">Formato da data</string>
+    <string name="settings_appearance_date_format_description">Sempre segue a túa preferencia rexional</string>
+    <string name="settings_appearance_date_format_tip">Cambia o teu idioma para cambiar o formato da data</string>
 </resources>

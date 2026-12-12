@@ -195,8 +195,8 @@
     <string name="settings_color_light">Luminoasă</string>
     <string name="settings_color_grey">Gri</string>
     <string name="settings_color_dark">Întunecată</string>
-    <string name="settings_color_day_always">Zi</string>
-    <string name="settings_color_night_always">Noapte</string>
+    <string name="settings_color_day_always">Întotdeauna ziua</string>
+    <string name="settings_color_night_always">Întotdeauna noaptea</string>
     <string name="settings_none">Niciunul</string>
     <string name="settings_color_day_night">Zi / Noapte</string>
     <string name="widget_style_rectangle">Dreptunghi</string>
@@ -681,7 +681,7 @@
     <string name="temperature_real_details">Temperatura măsurată.</string>
     <string name="temperature_feels_like_details">Cum se simte temperatura, ca urmare a umidității, a vântului și/sau a luminii solare.</string>
     <string name="ephemeris_about_dawn">Zorii zilei sunt momentul când apare prima lumină vizibilă înainte de răsăritul soarelui.</string>
-    <string name="temperature_degree_day_heating_explanation">Diferența dintre temperatura exterioară și o temperatură de referință considerată confortabilă folosită pentru a estima necesarul de energie pentru încălzire.</string>
+    <string name="temperature_degree_day_heating_explanation">Diferența dintre temperatura exterioară și o temperatură de referință considerată confortabilă folosită pentru a estima necesarul de energie pentru încălzire</string>
     <string name="temperature_degree_day_cooling_explanation">Diferența dintre temperatura exterioară și o temperatură de referință considerată confortabilă folosită pentru a estima necesarul de energie pentru răcire</string>
     <string name="temperature_normals_deviation">Abatere</string>
     <string name="temperature_normals_deviation_explanation_maximum">Abaterea față de media maximelor de temperatură din %s pentru această locație</string>
@@ -739,7 +739,7 @@
     <string name="pollen_details">Detalii polen</string>
     <string name="ephemeris_dawn_at">Zori la %s</string>
     <string name="ephemeris_dusk_at">Amurg la %s</string>
-    <string name="daytime_short">Ziua</string>
+    <string name="daytime_short">Zi</string>
     <string name="nighttime_short">Noaptea</string>
     <string name="nighttime_details">Începe seara și durează până în zorii zilei următoare</string>
     <string name="humidity_about">Despre umiditatea relativă</string>
@@ -791,5 +791,8 @@
     <string name="message_please_wait_refresh">Așteaptă finalizarea reîmprospătării</string>
     <string name="settings_main_background_title">Fundal bazat pe vreme</string>
     <string name="settings_weather_source_no_longer_exists">%s (nu mai există)</string>
-    <string name="action_reset_to_default">Resetare la implicit</string>
+    <string name="action_reset_to_default">Resetează la valorile implicite</string>
+    <string name="settings_appearance_date_format">Formatul datei</string>
+    <string name="settings_appearance_date_format_description">Urmează întotdeauna preferința regională</string>
+    <string name="settings_appearance_date_format_tip">Schimbă-ți limba pentru a schimba formatul datei</string>
 </resources>

@@ -818,4 +818,7 @@
     <string name="settings_main_background_title">날씨 기반 배경</string>
     <string name="settings_weather_source_no_longer_exists">%s (더는 존재하지 않음)</string>
     <string name="action_reset_to_default">기본값으로 초기화</string>
+    <string name="settings_appearance_date_format">날짜 형식</string>
+    <string name="settings_appearance_date_format_description">항상 사용자의 지역 설정을 따름</string>
+    <string name="settings_appearance_date_format_tip">날짜 형식을 변경하려면 언어를 변경하세요</string>
 </resources>

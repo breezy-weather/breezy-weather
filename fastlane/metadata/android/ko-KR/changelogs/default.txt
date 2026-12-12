@@ -1,0 +1,2 @@
+GitHub에서 릴리스 노트를 볼 수 있습니다:
+https://github.com/breezy-weather/breezy-weather/releases
