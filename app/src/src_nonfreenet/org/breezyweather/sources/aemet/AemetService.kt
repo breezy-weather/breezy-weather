@@ -37,12 +37,12 @@ import com.google.maps.android.SphericalUtil
 import com.google.maps.android.model.LatLng
 import dagger.hilt.android.qualifiers.ApplicationContext
 import io.reactivex.rxjava3.core.Observable
+import okhttp3.HttpUrl.Companion.toHttpUrl
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import org.breezyweather.BuildConfig
 import org.breezyweather.R
 import org.breezyweather.common.exceptions.InvalidLocationException
-import org.breezyweather.common.exceptions.InvalidOrIncompleteDataException
 import org.breezyweather.common.preference.EditTextPreference
 import org.breezyweather.common.preference.Preference
 import org.breezyweather.domain.settings.SourceConfigStore
@@ -103,17 +103,19 @@ class AemetService @Inject constructor(
             mApi.getCurrentUrl(
                 apiKey = apiKey,
                 estacion = estacion
-            ).map {
-                val path = it.datos?.substringAfter(AEMET_BASE_URL)
-                if (!path.isNullOrEmpty()) {
+            ).map { result ->
+                try {
+                    val parsedUrl = parseDatosUrl(result.datos)
                     mApi.getCurrent(
                         apiKey = apiKey,
-                        path = path
+                        path = parsedUrl.first,
+                        options = parsedUrl.second
                     ).onErrorResumeNext {
                         failedFeatures[SourceFeature.CURRENT] = it
                         Observable.just(emptyList())
                     }.blockingFirst()
-                } else {
+                } catch (e: Exception) {
+                    failedFeatures[SourceFeature.CURRENT] = e
                     emptyList()
                 }
             }.onErrorResumeNext {
@@ -128,17 +130,19 @@ class AemetService @Inject constructor(
             mApi.getNormalsUrl(
                 apiKey = apiKey,
                 estacion = estacion
-            ).map {
-                val path = it.datos?.substringAfter(AEMET_BASE_URL)
-                if (!path.isNullOrEmpty()) {
+            ).map { result ->
+                try {
+                    val parsedUrl = parseDatosUrl(result.datos)
                     mApi.getNormals(
                         apiKey = apiKey,
-                        path = path
+                        path = parsedUrl.first,
+                        options = parsedUrl.second
                     ).onErrorResumeNext {
                         failedFeatures[SourceFeature.NORMALS] = it
                         Observable.just(emptyList())
                     }.blockingFirst()
-                } else {
+                } catch (e: Exception) {
+                    failedFeatures[SourceFeature.NORMALS] = e
                     emptyList()
                 }
             }.onErrorResumeNext {
@@ -155,15 +159,20 @@ class AemetService @Inject constructor(
                 range = "diaria",
                 municipio = municipio
             ).map { result ->
-                val path = result.datos?.substringAfter(AEMET_BASE_URL)
-                if (path.isNullOrEmpty()) throw InvalidOrIncompleteDataException()
-                mApi.getDaily(
-                    apiKey = apiKey,
-                    path = path
-                ).onErrorResumeNext {
-                    failedFeatures[SourceFeature.FORECAST] = it
-                    Observable.just(emptyList())
-                }.blockingFirst()
+                try {
+                    val parsedUrl = parseDatosUrl(result.datos)
+                    mApi.getDaily(
+                        apiKey = apiKey,
+                        path = parsedUrl.first,
+                        options = parsedUrl.second
+                    ).onErrorResumeNext {
+                        failedFeatures[SourceFeature.FORECAST] = it
+                        Observable.just(emptyList())
+                    }.blockingFirst()
+                } catch (e: Exception) {
+                    failedFeatures[SourceFeature.FORECAST] = e
+                    emptyList()
+                }
             }.onErrorResumeNext {
                 failedFeatures[SourceFeature.FORECAST] = it
                 Observable.just(emptyList())
@@ -178,15 +187,20 @@ class AemetService @Inject constructor(
                 range = "horaria",
                 municipio = municipio
             ).map { result ->
-                val path = result.datos?.substringAfter(AEMET_BASE_URL)
-                if (path.isNullOrEmpty()) throw InvalidOrIncompleteDataException()
-                mApi.getHourly(
-                    apiKey = apiKey,
-                    path = path
-                ).onErrorResumeNext {
-                    failedFeatures[SourceFeature.FORECAST] = it
-                    Observable.just(emptyList())
-                }.blockingFirst()
+                try {
+                    val parsedUrl = parseDatosUrl(result.datos)
+                    mApi.getHourly(
+                        apiKey = apiKey,
+                        path = parsedUrl.first,
+                        options = parsedUrl.second
+                    ).onErrorResumeNext {
+                        failedFeatures[SourceFeature.FORECAST] = it
+                        Observable.just(emptyList())
+                    }.blockingFirst()
+                } catch (e: Exception) {
+                    failedFeatures[SourceFeature.FORECAST] = e
+                    emptyList()
+                }
             }.onErrorResumeNext {
                 failedFeatures[SourceFeature.FORECAST] = it
                 Observable.just(emptyList())
@@ -602,12 +616,12 @@ class AemetService @Inject constructor(
             throw InvalidLocationException()
         }
 
-        val stationList = mApi.getStationsUrl(apiKey).map {
-            val path = it.datos?.substringAfter(AEMET_BASE_URL)
-            if (path.isNullOrEmpty()) throw InvalidLocationException()
+        val stationList = mApi.getStationsUrl(apiKey).map { result ->
+            val parsedUrl = parseDatosUrl(result.datos)
             mApi.getStations(
                 apiKey = apiKey,
-                path = path
+                path = parsedUrl.first,
+                options = parsedUrl.second
             ).blockingFirst()
         }
 
@@ -662,6 +676,23 @@ class AemetService @Inject constructor(
             } else {
                 1.0
             }
+    }
+
+    private fun parseDatosUrl(
+        url: String?,
+    ): Pair<String, Map<String, String>> {
+        if (url === null || !url.startsWith(AEMET_BASE_URL)) {
+            throw IllegalArgumentException()
+        }
+
+        val httpUrl = url.toHttpUrl()
+        val options = httpUrl.encodedQuery
+            .orEmpty()
+            .split("&")
+            .filter { it.isNotEmpty() }
+            .associate { it.substringBefore("=") to it.substringAfter("=") }
+
+        return Pair(httpUrl.encodedPath.removePrefix("/opendata/"), options)
     }
 
     // CONFIG

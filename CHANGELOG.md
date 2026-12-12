@@ -24,6 +24,8 @@
 - Per-app language is now correctly remembered (@zbigniewfr)
 
 **Sources**
+- AEMET - Fix refresh issue
+- AEMET - Supply a new bundled API key valid for 3 months
 - BMKG - Should now work without any API key or token
 - Bright Sky (DWD) - Fix missing hourly pressure
 - Cyprus Department of Meteorology - Added as a new source for Cyprus (@sashkent3)
