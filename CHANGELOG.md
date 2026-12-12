@@ -47,6 +47,9 @@
 - Add pollen levels to datasharing lib
 - Remove unused `READ_APP_SPECIFIC_LOCALES` permission
 
+**Translations**
+- Translations updated
+
 
 # Version 6.2.2 (2026-08-23)
 
