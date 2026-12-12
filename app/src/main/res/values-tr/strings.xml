@@ -789,4 +789,6 @@
     <string name="settings_weather_source_no_longer_exists">%s (artık yok)</string>
     <string name="action_reset_to_default">Varsayılana sıfırla</string>
     <string name="settings_appearance_date_format">Tarih formatı</string>
+    <string name="settings_appearance_date_format_tip">Tarih formatını değiştirmek için dilinizi değiştirin</string>
+    <string name="settings_appearance_date_format_description">Her zaman bölge tercihinize göre ayarlanır</string>
 </resources>
