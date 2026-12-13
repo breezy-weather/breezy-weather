@@ -1,4 +1,4 @@
-Breezy Weather je bezplatná aplikácia s otvoreným kódom na sledovanie počasia v štýle Material 3 s bohatou ponukou funkcií a prepracovanými vizualizáciami, ktorá ponúka predpovede, aktuálne poveternostné podmienky, nowcasting, informácie o kvalite ovzdušia, peľovej záťaži a výstrahy z viac ako 50 zdrojov, ako sú NWS, Met Office UK, Met Éireann, ECCC a Open-Meteo.
+Breezy Weather je bezplatná aplikácia s otvoreným kódom na sledovanie počasia v štýle Material 3 s bohatou ponukou funkcií a prepracovanými vizualizáciami, ktorá ponúka predpovede, aktuálne poveternostné podmienky, nowcasting, informácie o kvalite ovzdušia, peľovej záťaži a výstrahy z viac ako 50 zdrojov, ako sú Open-Meteo.
 
 <b>Funkcie</b>
 
@@ -38,11 +38,9 @@ Voliteľné:
 - Poloha (ACCESS_COARSE_LOCATION, ACCESS_FINE_LOCATION, ACCESS_BACKGROUND_LOCATION): na zobrazenie počasia vo vašej aktuálnej polohe
 - Úložisko (READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE): pomáha pri nastavení živého pozadia s počasím a/alebo widgetov na niektorých zariadeniach
 - Dlaždica (EXPAND_STATUS_BAR): umožňuje spustiť aplikáciu z Rýchlych nastavení
-- Špecifický jazyk aplikácie (READ_APP_SPECIFIC_LOCALES): umožňuje uložiť špecifický jazyk pre aplikáciu a na niektorých zariadeniach prečítať túto hodnotu po reštarte
 
 <b>Licencia</b>
 
 - GNU Lesser General Public License v3.0
 - This License does not grant any rights in the trademarks, service marks, or logos of any Contributor.
-
 - Misrepresentation of the origin of that material is prohibited, and modified versions of such material must be marked in reasonable ways as different from the original version.

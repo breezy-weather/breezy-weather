@@ -26,6 +26,7 @@ import org.breezyweather.sources.aemet.json.AemetStationsResult
 import retrofit2.http.GET
 import retrofit2.http.Header
 import retrofit2.http.Path
+import retrofit2.http.QueryMap
 
 interface AemetApi {
     @GET("api/valores/climatologicos/inventarioestaciones/todasestaciones")
@@ -37,6 +38,7 @@ interface AemetApi {
     fun getStations(
         @Header("api_key") apiKey: String,
         @Path("path", encoded = true) path: String,
+        @QueryMap(encoded = true) options: Map<String, String>,
     ): Observable<List<AemetStationsResult>>
 
     @GET("api/prediccion/especifica/municipio/{range}/{municipio}")
@@ -50,12 +52,14 @@ interface AemetApi {
     fun getHourly(
         @Header("api_key") apiKey: String,
         @Path("path", encoded = true) path: String,
+        @QueryMap(encoded = true) options: Map<String, String>,
     ): Observable<List<AemetHourlyResult>>
 
     @GET("{path}")
     fun getDaily(
         @Header("api_key") apiKey: String,
         @Path("path", encoded = true) path: String,
+        @QueryMap(encoded = true) options: Map<String, String>,
     ): Observable<List<AemetDailyResult>>
 
     @GET("api/observacion/convencional/datos/estacion/{estacion}")
@@ -68,6 +72,7 @@ interface AemetApi {
     fun getCurrent(
         @Header("api_key") apiKey: String,
         @Path("path", encoded = true) path: String,
+        @QueryMap(encoded = true) options: Map<String, String>,
     ): Observable<List<AemetCurrentResult>>
 
     @GET("api/valores/climatologicos/normales/estacion/{estacion}")
@@ -80,5 +85,6 @@ interface AemetApi {
     fun getNormals(
         @Header("api_key") apiKey: String,
         @Path("path", encoded = true) path: String,
+        @QueryMap(encoded = true) options: Map<String, String>,
     ): Observable<List<AemetNormalsResult>>
 }

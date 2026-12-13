@@ -176,12 +176,9 @@ class NwsService @Inject constructor(
             nwsAlertsResult
         ) { forecastResult, dailyResult, currentResult, alertResult ->
             val current = if (SourceFeature.CURRENT in requestedFeatures) {
-                // Unfortunately, some stations report their update time as UTC while it’s actually local time
-                // So we need to subtract the timezone offset just to be safe
                 if (currentResult.properties?.timestamp != null &&
                     currentResult.properties.timestamp.time < Date().time -
-                    OUTDATED_HOURS.hours.inWholeMilliseconds + // Offset on next line is negative, don’t subtract here!
-                    location.timeZone.rawOffset // In milliseconds
+                    OUTDATED_HOURS.hours.inWholeMilliseconds
                 ) {
                     failedFeatures[SourceFeature.CURRENT] = OutdatedServerDataException()
                     null

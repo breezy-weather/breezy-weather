@@ -284,24 +284,25 @@
         <item>ECMWF IFS 0.25°</item>
         <item>ECMWF AIFS 0.25° Single</item>
         <item>CMA GRAPES Global</item>
-        <item>BOM ACCESS Global</item>
         <item>NCEP GFS Seamless</item>
         <item>NCEP GFS Global 0.11° / 0.25°</item>
-        <item>NCEP HRRR U.S. Conus</item>
-        <item>NCEP NBM U.S. Conus</item>
-        <item>NCEP NAM U.S. Conus</item>
+        <item>NCEP RRFS North America</item>
+        <item>NCEP RRFS U.S. CONUS</item>
+        <item>NCEP NBM U.S. CONUS</item>
         <item>NCEP AIGFS 0.25°</item>
         <item>NCEP HGEFS 0.25° Ensemble Mean</item>
         <item>JMA Seamless</item>
         <item>JMA MSM</item>
         <item>JMA GSM</item>
-        <item>KMA Seamless</item>
-        <item>KMA LDPS</item>
-        <item>KMA GDPS</item>
         <item>DWD ICON Seamless</item>
         <item>DWD ICON Global</item>
+        <item>DWD ICON Global Native</item>
+        <item>DWD AICON Global Native</item>
         <item>DWD ICON EU</item>
+        <item>DWD ICON EU Native</item>
         <item>DWD ICON D2</item>
+        <item>DWD ICON D2 Native</item>
+        <item>DWD ICON D2 RUC Native</item>
         <item>GEM Seamless</item>
         <item>GEM Global</item>
         <item>GEM Regional</item>
@@ -327,7 +328,7 @@
         <item>MeteoSwiss ICON CH1</item>
         <item>MeteoSwiss ICON CH2</item>
         <item>GeoSphere (with ECMWF) Seamless</item>
-        <item>GeoSphere AROME Austria</item>
+        <item>GeoSphere C-LAEF Austria</item>
         <item>CHMI Aladin Seamless</item>
         <item>CHMI Aladin Central Europe 2 km</item>
         <item>CHMI Aladin CZ 1 km</item>
@@ -338,24 +339,25 @@
         <item>ecmwf_ifs025</item>
         <item>ecmwf_aifs025_single</item>
         <item>cma_grapes_global</item>
-        <item>bom_access_global</item>
         <item>ncep_gfs_seamless</item>
         <item>ncep_gfs_global</item>
-        <item>ncep_hrrr_conus</item>
+        <item>ncep_rrfs_north_america</item>
+        <item>ncep_rrfs_conus</item>
         <item>ncep_nbm_conus</item>
-        <item>ncep_nam_conus</item>
         <item>ncep_aigfs025</item>
         <item>ncep_hgefs025_ensemble_mean</item>
         <item>jma_seamless</item>
         <item>jma_msm</item>
         <item>jma_gsm</item>
-        <item>kma_seamless</item>
-        <item>kma_ldps</item>
-        <item>kma_gdps</item>
         <item>dwd_icon_seamless</item>
         <item>dwd_icon_global</item>
+        <item>dwd_icon_global_native</item>
+        <item>dwd_aicon_global_native</item>
         <item>dwd_icon_eu</item>
+        <item>dwd_icon_eu_native</item>
         <item>dwd_icon_d2</item>
+        <item>dwd_icon_d2_native</item>
+        <item>dwd_icon_d2_ruc_native</item>
         <item>cmc_gem_seamless</item>
         <item>cmc_gem_gdps</item>
         <item>cmc_gem_rdps</item>
@@ -381,7 +383,7 @@
         <item>meteoswiss_icon_ch1</item>
         <item>meteoswiss_icon_ch2</item>
         <item>geosphere_seamless</item>
-        <item>geosphere_arome_austria</item>
+        <item>geosphere_claef_austria</item>
         <item>chmi_aladin_seamless</item>
         <item>chmi_aladin_central_europe_2km</item>
         <item>chmi_aladin_cz_1km</item>

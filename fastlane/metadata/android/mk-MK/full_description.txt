@@ -1,0 +1,46 @@
+Breezy Weather е бесплатна апликација за временска прогноза со отворен код, богата со функции, во стилот Material 3 Expressive, со добро осмислени визуелизации. Нуди прогноза, моментални временски услови, прогноза од минута во минута, квалитет на воздух, полен и предупредувања од повеќе од 50 извори на податоци за времето, како Open-Meteo.
+
+<b>Функции</b>
+
+- Дневна и часовна прогноза до 16 дена
+- Врнежи во следниот час
+- Моментални временски услови
+- Информации за квалитет на воздух, алергени, сонце и месечина
+- Предупредувања за невреме и врнежи
+- Споделување податоци со други апликации (како Gadgetbridge), само ако го вклучите
+- Внимание на пристапноста за читачи на екран и за други јазици и региони
+
+<b>Дизајн</b>
+
+- Material 3 Expressive
+- Детални 24-часовни графикони
+- Автоматски темен режим
+- Сопствени пакети со икони
+- Голем избор на виџети
+- Тапет во живо
+
+<b>Извори</b>
+
+- Во сите верзии: Open-Meteo, ANAM-BF, Bright Sky (DWD), DCCMS, DMN, DWR, EMI, FOSS Public Alert Server, GMet, IGEBU, INM, KNMI, Mali-Météo, Météo Benin, Météo Tchad, Météo Togo, Mettelsat, MSD, Pirate Weather, SMA (Seychelles), SMA (Sudan), SSMS
+- Не се слободни и не може да се хостираат самостојно (не се вклучени во верзиите со наставка _freenet): AccuWeather, AEMET, Atmo Auvergne-Rhône-Alpes, Atmo France, ATMO GrandEst, Atmo Hauts-de-France, AtmoSud, Baidu IP location, BMD, BMKG, CWA, DMI, ECCC, EKUK, EPD (Hong Kong), GeoNames, GeoSphere AT, HERE, HKO, Ilmateenistus, IMD, IMS, IP.SB, IPMA, LHMT, LVĢMC, JMA, MET Éireann, MET Norway, Met Office UK, Meteo AM, Météo-France, MeteoLux, MGM, Mixed China sources, NAMEM, NCDR, NCEI, NLSC, NWS, OpenWeather, PAGASA, SMG, Veðurstofa Íslands, WMO Severe Weather
+
+<b>Дозволи</b>
+
+Задолжителни:
+
+- Мрежа (ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, INTERNET): преземање временски податоци од изворите преку интернет
+
+Изборни:
+
+- Услуги во заднина (RECEIVE_BOOT_COMPLETED, WAKE_LOCK, SET_ALARM, FOREGROUND_SERVICE, FOREGROUND_SERVICE_DATA_SYNC, FOREGROUND_SERVICE_SPECIAL_USE): ажурирања на времето во заднина и закажани известувања за прогнозата
+- Игнорирање на оптимизацијата на батеријата (REQUEST_IGNORE_BATTERY_OPTIMIZATIONS): помага апликацијата да не биде исклучувана на некои уреди
+- Испраќање известувања (POST_NOTIFICATIONS): предупредувања, врнежи, прогноза за денес и утре, виџет за известување, напредок на ажурирањата во заднина итн.
+- Локација (ACCESS_COARSE_LOCATION, ACCESS_FINE_LOCATION, ACCESS_BACKGROUND_LOCATION): за прикажување на времето на вашата моментална локација
+- Складирање (READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE): помага при поставување на временскиот тапет во живо и/или виџетите на некои уреди
+- Плочка (EXPAND_STATUS_BAR): овозможува отворање на апликацијата од „Брзи поставки“
+
+<b>License</b>
+
+- GNU Lesser General Public License v3.0
+- This License does not grant any rights in the trademarks, service marks, or logos of any Contributor.
+- Misrepresentation of the origin of that material is prohibited, and modified versions of such material must be marked in reasonable ways as different from the original version.

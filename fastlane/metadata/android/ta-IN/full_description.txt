@@ -1,4 +1,4 @@
-Breezy Weather என்பது ஒரு பண்பு நிறைந்த இலவச மற்றும் திறந்த மூல பொருள் 3 வெளிப்படையான வானிலை பயன்பாடாகும், நன்கு சிந்திக்கப்பட்ட காட்சிப்படுத்தல்கள், முன்னறிவிப்பு, நிகழ்நேர வானிலை நிலைமைகள், நவ்காஸ்டிங், காற்றின் தரம், மகரந்தம், எச்சரிக்கைகள், NWS, Met Office UK, Met Éireann, ECCC மற்றும் Open-Meeo போன்ற 50 க்கும் மேற்பட்ட வானிலை மூலங்களிலிருந்து.
+Breezy Weather என்பது ஒரு பண்பு நிறைந்த இலவச மற்றும் திறந்த மூல பொருள் 3 வெளிப்படையான வானிலை பயன்பாடாகும், நன்கு சிந்திக்கப்பட்ட காட்சிப்படுத்தல்கள், முன்னறிவிப்பு, நிகழ்நேர வானிலை நிலைமைகள், நவ்காஸ்டிங், காற்றின் தரம், மகரந்தம், எச்சரிக்கைகள், Open-Meteo போன்ற 50 க்கும் மேற்பட்ட வானிலை மூலங்களிலிருந்து.
 
 <b>பண்புகள்</b>
 
@@ -21,8 +21,8 @@ Breezy Weather என்பது ஒரு பண்பு நிறைந்�
 
 <b>மூலங்கள்</b>
 
-- அனைத்து சுவைகளிலும்: Open-Meteo, ANAM-BF, Bright Sky (DWD), DCCMS, DMN, DWR, EMI, FOSS பொது எச்சரிக்கை சேவையகம், GMet, IGEBU, INM, KNMI,  Mettelsat, MSD, Pirate Weather, SMA (Seychelles), SMA (சூடான்), SSMS
-- libre/self-hostable அல்ல (பின்னொட்டு _freenet கொண்ட பதிப்புகளில் சேர்க்கப்படவில்லை): AccuWeather, AEMET, Atmo Auvergne-Rhône-Alpes, Atmo France, ATMO GrandEst, Atmo Hauts-de-France, AtmoSud, Baidu IP இருப்பிடம், BMD, BMKG, CWA, DMI, ECCC, EKUK, EPD (ஹாங்காங்), GeoNames, GeoSphere AT, HERE, HKO, IP. SB, IPMA, LHMT, LVĢMC, JMA, MET Éireann, MET நார்வே, மெட் ஆபிஸ் யுகே, Meteo AM, Météo-France, MeteoLux, MGM, கலப்பு சீனா ஆதாரங்கள், NAMEM, NCDR, NCEI, NLSC, NWS, OpenWeather, PAGASA, SMG,  WMO கடுமையான வானிலை
+- அனைத்து சுவைகளிலும்: Open-Meteo, ANAM-BF, Bright Sky (DWD), DCCMS, DMN, DWR, EMI, FOSS பொது எச்சரிக்கை சேவையகம், GMet, IGEBU, INM, KNMI, Mettelsat, MSD, Pirate Weather, SMA (Seychelles), SMA (சூடான்), SSMS
+- libre/self-hostable அல்ல (பின்னொட்டு _freenet கொண்ட பதிப்புகளில் சேர்க்கப்படவில்லை): AccuWeather, AEMET, Atmo Auvergne-Rhône-Alpes, Atmo France, ATMO GrandEst, Atmo Hauts-de-France, AtmoSud, Baidu IP இருப்பிடம், BMD, BMKG, CWA, DMI, ECCC, EKUK, EPD (ஹாங்காங்), GeoNames, GeoSphere AT, HERE, HKO, IP. SB, IPMA, LHMT, LVĢMC, JMA, MET Éireann, MET நார்வே, மெட் ஆபிஸ் யுகே, Meteo AM, Météo-France, MeteoLux, MGM, கலப்பு சீனா ஆதாரங்கள், NAMEM, NCDR, NCEI, NLSC, NWS, OpenWeather, PAGASA, SMG, WMO கடுமையான வானிலை
 
 <b>Permissions</b>
 
@@ -38,7 +38,6 @@ Optional:
 - Location (ACCESS_COARSE_LOCATION, ACCESS_FINE_LOCATION, ACCESS_BACKGROUND_LOCATION): to show weather in your current location
 - Storage (READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE): helps setting the live weather wallpaper and/or widgets on some devices
 - Tile (EXPAND_STATUS_BAR): allow to launch the app from Quick Settings
-- Specific app language (READ_APP_SPECIFIC_LOCALES): allows to save a specific language for the app and read the value after reboot on some devices
 
 <b>License</b>
 

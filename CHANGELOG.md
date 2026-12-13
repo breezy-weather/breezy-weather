@@ -13,19 +13,42 @@
 - Main screen - Forecast charts - Make threshold lines draw on top of chart instead of behind
 - Main screen - Forecast charts - Accessibility: texts will now take into account system font scale
 - Main screen - Forecast charts - Fix missing Daily Wind tab when there is no precipitation in the whole period
+- Main screen - Forecast charts - Fix last tab sometimes going beyond the block border
+- Main screen - Nowcasting - The threshold description texts when font size is high will no longer overlap each other
+- Main screen - Nowcasting - The nowcasting description text will no longer overlap with the chart
+- Details - Conditions - Add a tooltip in case the text is truncated
+- Live Wallpaper - Performance improvements (feedback appreciated!) (@Adenics)
+- Notifications - Dismiss old today/tomorrow/nowcasting notifications if no longer relevant
+- Widget - Clock + Daily (Vertical) - Temperature style - Now opens calendar when tapping on the date
+- Widget - Text - Custom subtitle is no longer truncated at 1 line, when right-aligned
+- Per-app language is now correctly remembered (@zbigniewfr)
 
 **Sources**
-- BMKG - Temporarily disable alert support
+- AEMET - Fix refresh issue
+- AEMET - Supply a new bundled API key valid for 3 months
+- BMKG - Should now work without any API key or token
+- Bright Sky (DWD) - Fix missing hourly pressure
+- Cyprus Department of Meteorology - Added as a new source for Cyprus (@sashkent3)
 - Gadgetbridge - Add pressure, cloud cover, and dewpoint (@ThomasKuehne)
+- Geosphere - Update to newer endpoint
+- MET IE - Fix icons sometimes being wrongly shown as thunderstorms
+- MET IE - Fix failure when only used as an alert source
 - MET Norway - Add wind gusts
+- NWS - Fix “Outdated data” error for some oversea territories when used as a current source
 - Open-Meteo - Update selectable weather models
+- PAGASA - No longer find a more distant station when one is outdated: will now consistently use the same station and report an outdated data error instead
 - Pollen Information - Add missing pollens: ash, chestnut, linden, plantain, sorrel
 - SMHI - Add precipitation probability and snow probability
 
 **Technical**
+- Default address lookup source for newly added current location is now Android Geocoder (when it is available) for standard versions of the app, to relieve a bit the load on the Nominatim source
 - Remove support for Android 6
-- Target Android 17
+- Target Android 17.2
 - Add pollen levels to datasharing lib
+- Remove unused `READ_APP_SPECIFIC_LOCALES` permission
+
+**Translations**
+- Translations updated
 
 
 # Version 6.2.2 (2026-08-23)

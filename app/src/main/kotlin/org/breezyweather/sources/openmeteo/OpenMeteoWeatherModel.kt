@@ -25,7 +25,7 @@ import org.breezyweather.common.utils.UnitUtils
  * List from:
  * https://open-meteo.com/en/docs/
  *
- * Up-to-date as of 2025-10-10
+ * Up-to-date as of 2026-12-03
  */
 enum class OpenMeteoWeatherModel(
     override val id: String,
@@ -36,13 +36,12 @@ enum class OpenMeteoWeatherModel(
     ECMWF_IFS025("ecmwf_ifs025"),
     ECMWF_AIFS025_SINGLE("ecmwf_aifs025_single"),
     CMA_GRAPES_GLOBAL("cma_grapes_global"),
-    BOM_ACCESS_GLOBAL("bom_access_global"),
 
     NCEP_GFS_SEAMLESS("ncep_gfs_seamless"),
     NCEP_GFS_GLOBAL("ncep_gfs_global"),
-    NCEP_HRRR_US_CONUS("ncep_hrrr_conus"),
+    NCEP_RRFS_NORTH_AMERICA("ncep_rrfs_north_america"),
+    NCEP_RRFS_US_CONUS("ncep_rrfs_conus"),
     NCEP_NBM_US_CONUS("ncep_nbm_conus"),
-    NCEP_NAM_US_CONUS("ncep_nam_conus"),
     NCEP_AIGFS("ncep_aigfs025"),
     NCEP_HGEFS_ENSEMBLE_MEAN("ncep_hgefs025_ensemble_mean"),
 
@@ -50,14 +49,15 @@ enum class OpenMeteoWeatherModel(
     JMA_MSM("jma_msm"),
     JMA_GSM("jma_gsm"),
 
-    KMA_SEAMLESS("kma_seamless"),
-    KMA_MSM("kma_ldps"),
-    KMA_GSM("kma_gdps"),
-
     DWD_ICON_SEAMLESS("dwd_icon_seamless"),
     DWD_ICON_GLOBAL("dwd_icon_global"),
+    DWD_ICON_GLOBAL_NATIVE("dwd_icon_global_native"),
+    DWD_AICON_GLOBAL_NATIVE("dwd_aicon_global_native"),
     DWD_ICON_EU("dwd_icon_eu"),
+    DWD_ICON_EU_NATIVE("dwd_icon_eu_native"),
     DWD_ICON_D2("dwd_icon_d2"),
+    DWD_ICON_D2_NATIVE("dwd_icon_d2_native"),
+    DWD_ICON_D2_RUC_NATIVE("dwd_icon_d2_ruc_native"),
 
     CMC_GEM_SEAMLESS("cmc_gem_seamless"),
     CMC_GEM_GLOBAL("cmc_gem_gdps"),
@@ -92,7 +92,7 @@ enum class OpenMeteoWeatherModel(
     METEOSWISS_ICON_CH2("meteoswiss_icon_ch2"),
 
     GEOSPHERE_SEAMLESS("geosphere_seamless"),
-    GEOSPHERE_AROME_AUSTRIA("geosphere_arome_austria"),
+    GEOSPHERE_CLAEF_AUSTRIA("geosphere_claef_austria"),
 
     CHMI_ALADIN_SEAMLESS("chmi_aladin_seamless"),
     CHMI_ALADIN_CENTRAL_EUROPE("chmi_aladin_central_europe_2km"),
