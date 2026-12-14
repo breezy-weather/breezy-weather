@@ -787,4 +787,8 @@
     <string name="message_please_wait_refresh">Пожалуйста, дождитесь завершения обновления</string>
     <string name="settings_source_api_key_invalid">Значение не соответствует ожидаемому формату</string>
     <string name="settings_main_background_title">Фон, основанный на погоде</string>
+    <string name="settings_weather_source_no_longer_exists">%s (больше не существует)</string>
+    <string name="settings_appearance_date_format">Формат даты</string>
+    <string name="settings_appearance_date_format_description">Всегда следовать предпочтениям моего региона</string>
+    <string name="settings_appearance_date_format_tip">Смените язык для изменения формата даты</string>
 </resources>
