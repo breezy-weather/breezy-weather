@@ -829,4 +829,13 @@
     <string name="message_source_non_free_network_title">แหล่งข้อมูลนี้ต้องการแอปรุ่นมาตรฐาน</string>
     <string name="message_source_non_free_network_content">คุณกำลังใช้แอปรุ่นฟรีเน็ต ซึ่งรองรับเฉพาะแหล่งข้อมูลบนเครือข่ายเสรีเท่านั้น หากคุณต้องการใช้แหล่งข้อมูลนี้ต่อไป คุณจำเป็นต้องเปลี่ยนกลับไปใช้รุ่นมาตรฐาน หรือใช้แหล่งข้อมูลอื่น</string>
     <string name="settings_weather_source_non_freenet">%s (บริการเครือข่ายที่ไม่เสรี)</string>
+    <string name="pressure_standard">มาตรฐาน</string>
+    <string name="action_reset_to_default">เปลี่ยนกลับเป็นค่าเริ่มต้น</string>
+    <string name="message_please_wait_refresh">กรุณารอให้การรีเฟรชเสร็จสมบูรณ์</string>
+    <string name="settings_weather_source_no_longer_exists">%s (หายไปแล้ว)</string>
+    <string name="settings_source_api_key_invalid">ค่าที่ระบุไม่ได้อยู่ในรูปแบบที่ถูกต้อง</string>
+    <string name="settings_appearance_date_format">รูปแบบของวันที่</string>
+    <string name="settings_appearance_date_format_description">ใช้ค่าตามการตั้งค่าภูมิภาคของคุณเสมอ</string>
+    <string name="settings_appearance_date_format_tip">เปลี่ยนภาษาของคุณเพื่อเปลี่ยนรูปแบบของวันที่</string>
+    <string name="settings_main_background_title">ภาพพื้นหลังตามสภาพอากาศ</string>
 </resources>
