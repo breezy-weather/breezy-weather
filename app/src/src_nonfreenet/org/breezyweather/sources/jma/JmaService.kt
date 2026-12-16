@@ -199,10 +199,10 @@ class JmaService @Inject constructor(
         val alert = if (SourceFeature.ALERT in requestedFeatures) {
             mApi.getAlert(prefArea).onErrorResumeNext {
                 failedFeatures[SourceFeature.ALERT] = it
-                Observable.just(JmaAlertResult())
+                Observable.just(emptyList())
             }
         } else {
-            Observable.just(JmaAlertResult())
+            Observable.just(emptyList())
         }
 
         return Observable.zip(current, bulletin, daily, hourly, alert) {
@@ -210,7 +210,7 @@ class JmaService @Inject constructor(
                 bulletinResult: JmaBulletinResult,
                 dailyResult: List<JmaDailyResult>,
                 hourlyResult: JmaHourlyResult,
-                alertResult: JmaAlertResult,
+                alertResult: List<JmaAlertResult>,
             ->
             WeatherWrapper(
                 dailyForecast = if (SourceFeature.FORECAST in requestedFeatures) {
@@ -503,27 +503,29 @@ class JmaService @Inject constructor(
 
     private fun getAlertList(
         context: Context,
-        alertResult: JmaAlertResult,
+        alertResult: List<JmaAlertResult>,
         class20s: String,
     ): List<Alert> {
         val alertList = mutableListOf<Alert>()
         var severity: AlertSeverity
-        alertResult.areaTypes?.getOrNull(1)?.areas?.forEach { area ->
-            if (area.code == class20s) {
-                area.warnings?.forEach { warning ->
-                    if (warning.status != "発表警報・注意報はなし" && warning.status != "解除") {
-                        severity = getAlertSeverity(warning.code)
-                        alertList.add(
-                            Alert(
-                                alertId = "${warning.code} ${alertResult.reportDatetime?.time}",
-                                startDate = alertResult.reportDatetime,
-                                headline = getAlertHeadline(context, warning.code),
-                                description = alertResult.headlineText?.trim(),
-                                source = alertResult.publishingOffice?.trim(),
-                                severity = severity,
-                                color = getAlertColor(severity)
+        alertResult.forEach { alert ->
+            alert.warning?.class20Items?.forEach { alertItem ->
+                if (alertItem.areaCode == class20s) {
+                    alertItem.kinds?.forEach { kind ->
+                        if (kind.status != "発表警報・注意報はなし" && kind.status != "解除") {
+                            severity = getAlertSeverity(kind.code)
+                            alertList.add(
+                                Alert(
+                                    alertId = "${kind.code} ${alert.reportDatetime?.time}",
+                                    startDate = alert.reportDatetime,
+                                    headline = getAlertHeadline(context, kind.code),
+                                    description = alert.headlineText?.trim(),
+                                    source = alert.publishingOffice,
+                                    severity = severity,
+                                    color = getAlertColor(severity)
+                                )
                             )
-                        )
+                        }
                     }
                 }
             }

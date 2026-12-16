@@ -76,8 +76,8 @@ interface JmaApi {
         @Path("prefArea") prefArea: String,
     ): Observable<JmaBulletinResult>
 
-    @GET("bosai/warning/data/warning/{prefArea}.json")
+    @GET("bosai/warning/data/r8/{prefArea}.json")
     fun getAlert(
         @Path("prefArea") prefArea: String,
-    ): Observable<JmaAlertResult>
+    ): Observable<List<JmaAlertResult>>
 }
