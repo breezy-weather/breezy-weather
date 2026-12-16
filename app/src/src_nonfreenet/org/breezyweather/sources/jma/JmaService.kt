@@ -199,10 +199,10 @@ class JmaService @Inject constructor(
         val alert = if (SourceFeature.ALERT in requestedFeatures) {
             mApi.getAlert(prefArea).onErrorResumeNext {
                 failedFeatures[SourceFeature.ALERT] = it
-                Observable.just(JmaAlertResult())
+                Observable.just(emptyList())
             }
         } else {
-            Observable.just(JmaAlertResult())
+            Observable.just(emptyList())
         }
 
         return Observable.zip(current, bulletin, daily, hourly, alert) {
@@ -210,7 +210,7 @@ class JmaService @Inject constructor(
                 bulletinResult: JmaBulletinResult,
                 dailyResult: List<JmaDailyResult>,
                 hourlyResult: JmaHourlyResult,
-                alertResult: JmaAlertResult,
+                alertResult: List<JmaAlertResult>,
             ->
             WeatherWrapper(
                 dailyForecast = if (SourceFeature.FORECAST in requestedFeatures) {
@@ -367,7 +367,7 @@ class JmaService @Inject constructor(
             series.areas?.forEach { area ->
                 forecastAmedasCodes
                     .filter { area.area.code == it }
-                    .forEach { code ->
+                    .forEach { _ ->
                         series.timeDefines?.forEachIndexed { i, timeDefines ->
                             timeDefines.time.let {
                                 val hour = formatter.format(Date(it))
@@ -503,27 +503,30 @@ class JmaService @Inject constructor(
 
     private fun getAlertList(
         context: Context,
-        alertResult: JmaAlertResult,
+        alertResult: List<JmaAlertResult>,
         class20s: String,
     ): List<Alert> {
         val alertList = mutableListOf<Alert>()
         var severity: AlertSeverity
-        alertResult.areaTypes?.getOrNull(1)?.areas?.forEach { area ->
-            if (area.code == class20s) {
-                area.warnings?.forEach { warning ->
-                    if (warning.status != "発表警報・注意報はなし" && warning.status != "解除") {
-                        severity = getAlertSeverity(warning.code)
-                        alertList.add(
-                            Alert(
-                                alertId = "${warning.code} ${alertResult.reportDatetime?.time}",
-                                startDate = alertResult.reportDatetime,
-                                headline = getAlertHeadline(context, warning.code),
-                                description = alertResult.headlineText?.trim(),
-                                source = alertResult.publishingOffice?.trim(),
-                                severity = severity,
-                                color = getAlertColor(severity)
+        alertResult.forEach { alert ->
+            alert.warning?.class20Items?.forEach { alertItem ->
+                if (alertItem.areaCode == class20s) {
+                    alertItem.kinds?.forEach { kind ->
+                        if (kind.status != "発表警報・注意報はなし" && kind.status != "解除") {
+                            severity = getAlertSeverity(kind.code)
+                            alertList.add(
+                                Alert(
+                                    alertId = "${kind.code} ${alert.reportDatetime?.time}",
+                                    startDate = alert.reportDatetime,
+                                    headline = getAlertHeadline(context, kind.code),
+                                    description = alert.headlineText?.trim(),
+                                    instruction = getAlertInstruction(context, severity),
+                                    source = alert.publishingOffice,
+                                    severity = severity,
+                                    color = getAlertColor(severity)
+                                )
                             )
-                        )
+                        }
                     }
                 }
             }
@@ -670,10 +673,17 @@ class JmaService @Inject constructor(
     ): String? {
         return when (code) {
             "33" -> context.getString(R.string.jma_warning_text_heavy_rain_emergency) // 大雨特別警報
+            "43" -> context.getString(R.string.jma_warning_text_heavy_rain_urgent) // 大雨危険警報
             "03" -> context.getString(R.string.jma_warning_text_heavy_rain_warning) // 大雨警報
             "10" -> context.getString(R.string.jma_warning_text_heavy_rain_advisory) // 大雨注意報
-            "04" -> context.getString(R.string.jma_warning_text_flood_warning) // 洪水警報
-            "18" -> context.getString(R.string.jma_warning_text_flood_advisory) // 洪水注意報
+            "39" -> context.getString(R.string.jma_warning_text_landslide_emergency) // 土砂災害特別警報
+            "49" -> context.getString(R.string.jma_warning_text_landslide_urgent) // 土砂災害危険警報
+            "09" -> context.getString(R.string.jma_warning_text_landslide_warning) // 土砂災害警報
+            "29" -> context.getString(R.string.jma_warning_text_landslide_advisory) // 土砂災害注意報
+            "38" -> context.getString(R.string.jma_warning_text_storm_surge_emergency) // 高潮特別警報
+            "48" -> context.getString(R.string.jma_warning_text_storm_surge_urgent) // 高潮危険警報
+            "08" -> context.getString(R.string.jma_warning_text_storm_surge_warning) // 高潮警報
+            "19" -> context.getString(R.string.jma_warning_text_storm_surge_advisory) // 高潮注意報
             "35" -> context.getString(R.string.jma_warning_text_storm_emergency) // 暴風特別警報
             "05" -> context.getString(R.string.jma_warning_text_storm_warning) // 暴風警報
             "15" -> context.getString(R.string.jma_warning_text_gale_advisory) // 強風注意報
@@ -686,10 +696,6 @@ class JmaService @Inject constructor(
             "37" -> context.getString(R.string.jma_warning_text_high_wave_emergency) // 波浪特別警報
             "07" -> context.getString(R.string.jma_warning_text_high_wave_warning) // 波浪警報
             "16" -> context.getString(R.string.jma_warning_text_high_wave_advisory) // 波浪注意報
-            "38" -> context.getString(R.string.jma_warning_text_storm_surge_emergency) // 高潮特別警報
-            "08" -> context.getString(R.string.jma_warning_text_storm_surge_warning) // 高潮警報
-            "19+" -> context.getString(R.string.jma_warning_text_storm_surge_advisory) // 高潮注意報
-            "19" -> context.getString(R.string.jma_warning_text_storm_surge_advisory) // 高潮注意報
             "14" -> context.getString(R.string.jma_warning_text_thunderstorm_advisory) // 雷注意報
             "17" -> context.getString(R.string.jma_warning_text_snow_melting_advisory) // 融雪注意報
             "20" -> context.getString(R.string.jma_warning_text_dense_fog_advisory) // 濃霧注意報
@@ -707,10 +713,10 @@ class JmaService @Inject constructor(
         code: String?,
     ): AlertSeverity {
         return when (code) {
-            "33" -> AlertSeverity.EXTREME
-            "35", "32", "36", "37", "38", "08" -> AlertSeverity.SEVERE
-            "03", "04", "05", "02", "06", "07", "19+" -> AlertSeverity.MODERATE
-            "10", "18", "15", "13", "12", "16", "19", "14", "17",
+            "33", "39", "38", "35", "32", "36", "37" -> AlertSeverity.EXTREME
+            "43", "49", "48" -> AlertSeverity.SEVERE
+            "03", "09", "08", "05", "02", "06", "07" -> AlertSeverity.MODERATE
+            "10", "29", "19", "15", "13", "12", "16", "14", "17",
             "20", "21", "22", "23", "24", "25", "26",
             -> AlertSeverity.MINOR
             else -> AlertSeverity.UNKNOWN
@@ -726,6 +732,19 @@ class JmaService @Inject constructor(
             AlertSeverity.MODERATE -> Color.rgb(255, 40, 0)
             AlertSeverity.MINOR -> Color.rgb(242, 231, 0)
             else -> Alert.colorFromSeverity(AlertSeverity.UNKNOWN)
+        }
+    }
+
+    private fun getAlertInstruction(
+        context: Context,
+        severity: AlertSeverity,
+    ): String? {
+        return when (severity) {
+            AlertSeverity.EXTREME -> context.getString(R.string.jma_warning_text_instruction_emergency)
+            AlertSeverity.SEVERE -> context.getString(R.string.jma_warning_text_instruction_urgent)
+            AlertSeverity.MODERATE -> context.getString(R.string.jma_warning_text_instruction_warning)
+            AlertSeverity.MINOR -> context.getString(R.string.jma_warning_text_instruction_advisory)
+            else -> null
         }
     }
 
@@ -772,10 +791,7 @@ class JmaService @Inject constructor(
         }
         val locationList = mutableListOf<LocationAddressInfo>()
         matchingLocations[0].let {
-            val code = it.getProperty("code")
-            if (code == null) {
-                throw InvalidLocationException()
-            }
+            val code = it.getProperty("code") ?: throw InvalidLocationException()
             var city = if (context.currentLocale.code.startsWith("ja")) {
                 areasResult.class20s?.get(code)?.name ?: ""
             } else {

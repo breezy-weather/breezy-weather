@@ -25,5 +25,5 @@ data class JmaAlertResult(
     @Serializable(DateSerializer::class) val reportDatetime: Date? = null,
     val publishingOffice: String? = null,
     val headlineText: String? = null,
-    val areaTypes: List<JmaAlertAreaTypes>? = null,
+    val warning: JmaAlertWarning? = null,
 )

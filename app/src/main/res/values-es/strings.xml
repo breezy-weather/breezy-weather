@@ -476,6 +476,10 @@
     <string name="common_weather_text_drizzle_freezing">Llovizna gélida</string>
     <string name="openmeteo_weather_text_thunderstorm_slight_or_moderate">Tormenta ligera o moderada</string>
     <string name="openmeteo_weather_text_thunderstorm_with_heavy_hail">Tormenta con granizo fuerte</string>
+    <string name="jma_warning_text_instruction_emergency">¡Riesgo para la vida! ¡Asegure su seguridad de inmediato!</string>
+    <string name="jma_warning_text_instruction_urgent">Evacuación de todas las personas de los lugares con peligro</string>
+    <string name="jma_warning_text_instruction_warning">Evacuación de personas mayores, etc. de los lugares con peligro</string>
+    <string name="jma_warning_text_instruction_advisory">Comprobar las acciones de evacuación propias</string>
     <string name="null_data_text">N/A</string>
     <string name="common_weather_text_drizzle_freezing_heavy">Llovizna gélida fuerte</string>
     <string name="settings_unavailable_no_background_updates">No disponible, active primero las actualizaciones en segundo plano</string>
@@ -583,6 +587,7 @@
     <string name="common_weather_text_dust">Polvo</string>
     <string name="common_weather_text_dust_storm">Tormenta de polvo</string>
     <string name="jma_warning_text_heavy_rain_emergency">Alerta especial de lluvia torrencial</string>
+    <string name="jma_warning_text_heavy_rain_urgent">Alerta urgente de lluvia torrencial</string>
     <string name="jma_warning_text_heavy_rain_warning">Alerta de lluvia torrencial</string>
     <string name="jma_warning_text_heavy_rain_advisory">Advertencia de lluvia torrencial</string>
     <string name="jma_warning_text_flood_warning">Alerta de inundación</string>
@@ -599,7 +604,12 @@
     <string name="jma_warning_text_high_wave_emergency">Alerta especial de oleaje</string>
     <string name="jma_warning_text_high_wave_warning">Alerta de oleaje</string>
     <string name="jma_warning_text_high_wave_advisory">Advertencia de oleaje</string>
+    <string name="jma_warning_text_landslide_emergency">Alerta especial de desastre por deslizamiento de tierra</string>
+    <string name="jma_warning_text_landslide_urgent">Alerta urgente de desastre por deslizamiento de tierra</string>
+    <string name="jma_warning_text_landslide_warning">Alerta de desastre por deslizamiento de tierra</string>
+    <string name="jma_warning_text_landslide_advisory">Advertencia de desastre por deslizamiento de tierra</string>
     <string name="jma_warning_text_storm_surge_emergency">Alerta especial de marea alta</string>
+    <string name="jma_warning_text_storm_surge_urgent">Alerta urgente de marea alta</string>
     <string name="jma_warning_text_storm_surge_warning">Alerta de marea alta</string>
     <string name="jma_warning_text_storm_surge_advisory">Advertencia de marea alta</string>
     <string name="jma_warning_text_thunderstorm_advisory">Advertencia de trueno</string>

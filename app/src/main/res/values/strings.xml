@@ -1170,8 +1170,17 @@
     <string name="meteolux_warning_text_level_4" translatable="false">Significant danger</string>
     <!-- Warning texts for JMA -->
     <string name="jma_warning_text_heavy_rain_emergency" translatable="false">Heavy rain emergency warning</string>
+    <string name="jma_warning_text_heavy_rain_urgent" translatable="false">Heavy rain urgent warning</string>
     <string name="jma_warning_text_heavy_rain_warning" translatable="false">Heavy rain warning</string>
     <string name="jma_warning_text_heavy_rain_advisory" translatable="false">Heavy rain advisory</string>
+    <string name="jma_warning_text_landslide_emergency" translatable="false">Landslide emergency warning</string>
+    <string name="jma_warning_text_landslide_urgent" translatable="false">Landslide urgent warning</string>
+    <string name="jma_warning_text_landslide_warning" translatable="false">Landslide warning</string>
+    <string name="jma_warning_text_landslide_advisory" translatable="false">Landslide advisory</string>
+    <string name="jma_warning_text_storm_surge_emergency" translatable="false">Storm surge emergency warning</string>
+    <string name="jma_warning_text_storm_surge_urgent" translatable="false">Storm surge urgent warning</string>
+    <string name="jma_warning_text_storm_surge_warning" translatable="false">Storm surge warning</string>
+    <string name="jma_warning_text_storm_surge_advisory" translatable="false">Storm surge advisory</string>
     <string name="jma_warning_text_flood_warning" translatable="false">Flood warning</string>
     <string name="jma_warning_text_flood_advisory" translatable="false">Flood advisory</string>
     <string name="jma_warning_text_storm_emergency" translatable="false">Storm emergency warning</string>
@@ -1186,9 +1195,6 @@
     <string name="jma_warning_text_high_wave_emergency" translatable="false">High wave emergency warning</string>
     <string name="jma_warning_text_high_wave_warning" translatable="false">High wave warning</string>
     <string name="jma_warning_text_high_wave_advisory" translatable="false">High wave advisory</string>
-    <string name="jma_warning_text_storm_surge_emergency" translatable="false">Storm surge emergency warning</string>
-    <string name="jma_warning_text_storm_surge_warning" translatable="false">Storm surge warning</string>
-    <string name="jma_warning_text_storm_surge_advisory" translatable="false">Storm surge advisory</string>
     <string name="jma_warning_text_thunderstorm_advisory" translatable="false">Thunderstorm advisory</string>
     <string name="jma_warning_text_snow_melting_advisory" translatable="false">Snow melting advisory</string>
     <string name="jma_warning_text_dense_fog_advisory" translatable="false">Dense fog advisory</string>
@@ -1198,6 +1204,10 @@
     <string name="jma_warning_text_frost_advisory" translatable="false">Frost advisory</string>
     <string name="jma_warning_text_ice_accretion_advisory" translatable="false">Ice accretion advisory</string>
     <string name="jma_warning_text_snow_accretion_advisory" translatable="false">Snow accretion advisory</string>
+    <string name="jma_warning_text_instruction_emergency" translatable="false">Life-threatening situation, ensure safety immediately!</string>
+    <string name="jma_warning_text_instruction_urgent" translatable="false">All residents should evacuate from affected areas</string>
+    <string name="jma_warning_text_instruction_warning" translatable="false">Elderly people, those with disabilities, and others who may need more time to evacuate should evacuate from affected areas.</string>
+    <string name="jma_warning_text_instruction_advisory" translatable="false">Confirm your evacuation actions</string>
     <!-- Weather texts for NWS -->
     <string name="nws_weather_text_freezing_spray" translatable="false">Freezing spray</string>
     <string name="nws_weather_text_ice_crystals" translatable="false">Ice crystals</string>

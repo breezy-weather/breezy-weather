@@ -408,6 +408,10 @@
     <string name="action_close">关闭</string>
     <string name="dialog_permissions_notification_content">点击此处启用有关天气预警的通知，或稍后在设置中决定。</string>
     <string name="dialog_permissions_notification_title">随时获取信息</string>
+    <string name="jma_warning_text_instruction_emergency">生命危险　立即确保安全！</string>
+    <string name="jma_warning_text_instruction_urgent">所有人远离危险场所，进行避难</string>
+    <string name="jma_warning_text_instruction_warning">老年人等远离危险场所，进行避难</string>
+    <string name="jma_warning_text_instruction_advisory">确认自己的避难行动</string>
     <string name="null_data_text">无数据</string>
     <string name="location_search_no_results_advice">确保您的搜索拼写正确并且不要太具体。或者您可以尝试其他位置搜索源，这可能会产生不同的结果。</string>
     <string name="location_search_no_results">%1$s 找不到 %2$s</string>
@@ -633,6 +637,7 @@
     <string name="common_weather_text_dust_storm">沙尘暴</string>
     <string name="common_weather_text_dust">沙尘</string>
     <string name="jma_warning_text_heavy_rain_emergency">大雨特别警报</string>
+    <string name="jma_warning_text_heavy_rain_urgent">大雨危险警报</string>
     <string name="jma_warning_text_heavy_rain_warning">大雨警报</string>
     <string name="jma_warning_text_heavy_rain_advisory">大雨注意报</string>
     <string name="jma_warning_text_flood_warning">洪水警报</string>
@@ -649,7 +654,12 @@
     <string name="jma_warning_text_high_wave_emergency">海浪特别警报</string>
     <string name="jma_warning_text_high_wave_warning">海浪警报</string>
     <string name="jma_warning_text_high_wave_advisory">海浪注意报</string>
+    <string name="jma_warning_text_landslide_emergency">土石流特别警报</string>
+    <string name="jma_warning_text_landslide_urgent">土石流危险警报</string>
+    <string name="jma_warning_text_landslide_warning">土石流警报</string>
+    <string name="jma_warning_text_landslide_advisory">土石流注意报</string>
     <string name="jma_warning_text_storm_surge_emergency">暴潮特别警报</string>
+    <string name="jma_warning_text_storm_surge_urgent">暴潮危险警报</string>
     <string name="jma_warning_text_storm_surge_warning">暴潮警报</string>
     <string name="jma_warning_text_storm_surge_advisory">暴潮注意报</string>
     <string name="jma_warning_text_thunderstorm_advisory">闪电注意报</string>

@@ -19,7 +19,7 @@ package org.breezyweather.sources.jma.json
 import kotlinx.serialization.Serializable
 
 @Serializable
-data class JmaAlertArea(
-    val code: String?,
-    val warnings: List<JmaAlertWarning>?,
+data class JmaAlertKind(
+    val code: String? = null,
+    val status: String? = null,
 )
