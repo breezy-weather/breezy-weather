@@ -405,6 +405,10 @@
     <string name="temperature_degree_day_cooling">Độ-ngày làm mát</string>
     <string name="temperature_degree_day_heating">Độ-ngày sưởi ấm</string>
     <string name="location_service_native">API gốc</string>
+    <string name="jma_warning_text_instruction_emergency">Nguy hiểm đến tính mạng    Đảm bảo an toàn ngay lập tức!</string>
+    <string name="jma_warning_text_instruction_urgent">Tất cả sơ tán khỏi nơi nguy hiểm</string>
+    <string name="jma_warning_text_instruction_warning">Sơ tán người cao tuổi v.v. khỏi nơi nguy hiểm</string>
+    <string name="jma_warning_text_instruction_advisory">Xác nhận hành động sơ tán của mình</string>
     <string name="null_data_text">N/A</string>
     <string name="settings_weather_source_portal">Cổng thông tin</string>
     <string name="widget_clock_font_sans_serif">Không chân</string>
@@ -595,6 +599,7 @@
     <string name="hko_warning_text_fire_yellow_description">Cảnh báo nguy hiểm vàng đã được ban hành và nguy cơ xảy ra hỏa hoạn ở mức cao.</string>
     <string name="hko_warning_text_fire_red_description">Cảnh báo nguy hiểm đỏ đã được ban hành và nguy cơ xảy ra hỏa hoạn ở nguy hiểm.</string>
     <string name="jma_warning_text_heavy_rain_emergency">Cảnh báo đặc biết mưa to</string>
+    <string name="jma_warning_text_heavy_rain_urgent">Cảnh báo khẩn cấp mưa to</string>
     <string name="jma_warning_text_heavy_rain_warning">Cảnh báo mưa to</string>
     <string name="jma_warning_text_heavy_rain_advisory">Thông tin lưu ý mưa to</string>
     <string name="jma_warning_text_flood_warning">Cảnh báo lũ lụt</string>
@@ -611,7 +616,12 @@
     <string name="jma_warning_text_high_wave_emergency">Cảnh báo đặc biết sóng cao</string>
     <string name="jma_warning_text_high_wave_warning">Cảnh báo sóng cao</string>
     <string name="jma_warning_text_high_wave_advisory">Thông tin lưu ý sóng cao</string>
+    <string name="jma_warning_text_landslide_emergency">Cảnh báo đặc biết tai họa sạt lở đất</string>
+    <string name="jma_warning_text_landslide_urgent">Cảnh báo khẩn cấp tai họa sạt lở đất</string>
+    <string name="jma_warning_text_landslide_warning">Cảnh báo tai họa sạt lở đất</string>
+    <string name="jma_warning_text_landslide_advisory">Thông tin lưu ý tai họa sạt lở đất</string>
     <string name="jma_warning_text_storm_surge_emergency">Cảnh báo đặc biết triều cường</string>
+    <string name="jma_warning_text_storm_surge_urgent">Cảnh báo khẩn cấp triều cường</string>
     <string name="jma_warning_text_storm_surge_warning">Cảnh báo triều cường</string>
     <string name="jma_warning_text_storm_surge_advisory">Thông tin lưu ý triều cường</string>
     <string name="jma_warning_text_thunderstorm_advisory">Thông tin lưu ý sấm sét</string>

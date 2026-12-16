@@ -421,6 +421,10 @@
     <string name="precipitation_intensity_medium">보통 비</string>
     <string name="weather_message_too_frequent_refreshes">다시 시도하기 전 잠시만 더 기다려 주십시오…</string>
     <string name="location_message_permission_background_missing">백그라운드 위치 접근 권한이 없습니다</string>
+    <string name="jma_warning_text_instruction_emergency">생명의 위험  즉시 안전 확보!</string>
+    <string name="jma_warning_text_instruction_urgent">위험한 장소에서 전원 대피</string>
+    <string name="jma_warning_text_instruction_warning">위험한 장소에서 고령자 등 대피</string>
+    <string name="jma_warning_text_instruction_advisory">자신의 대피 행동을 확인</string>
     <string name="null_data_text">정보없음</string>
     <string name="location_delete_location_dialog_title">위치정보를 제거할까요?</string>
     <string name="location_swipe_to_delete">왼쪽으로 밀어 이 항목을 삭제할 수 있습니다</string>
@@ -444,6 +448,7 @@
     <string name="dialog_permissions_notification_content">기상특보 알림을 켜려면 여기를 누르거나 나중에 설정에서 결정하세요.</string>
     <string name="dialog_permissions_location_background_content">백그라운드일 때 날씨를 Android에서 확인한 최신 위치로 갱신하려면, 위치 권한을 “항상 허용”으로 설정해야 합니다. 그렇지 않으면 최근 앱 실행 시 수신한 좌표를 기반으로 날씨를 갱신하며, 이는 오래된 위치일 수 있습니다.</string>
     <string name="jma_warning_text_heavy_rain_emergency">폭우 특별 경보</string>
+    <string name="jma_warning_text_heavy_rain_urgent">폭우 위험 경보</string>
     <string name="jma_warning_text_heavy_rain_warning">폭우 경보</string>
     <string name="jma_warning_text_heavy_rain_advisory">폭우 주의보</string>
     <string name="jma_warning_text_flood_warning">홍수 경보</string>
@@ -460,7 +465,12 @@
     <string name="jma_warning_text_high_wave_emergency">파랑 특별 경보</string>
     <string name="jma_warning_text_high_wave_warning">파랑 경보</string>
     <string name="jma_warning_text_high_wave_advisory">파랑 주의보</string>
+    <string name="jma_warning_text_landslide_emergency">토사 재해 특별 경보</string>
+    <string name="jma_warning_text_landslide_urgent">토사 재해 위험 경보</string>
+    <string name="jma_warning_text_landslide_warning">토사 재해 위험 경보</string>
+    <string name="jma_warning_text_landslide_advisory">토사 재해 위험 경보</string>
     <string name="jma_warning_text_storm_surge_emergency">고조 (바다의 물이 늘어남) 특별 경보</string>
+    <string name="jma_warning_text_storm_surge_urgent">고조 (바다의 물이 늘어남) 위험 경보</string>
     <string name="jma_warning_text_storm_surge_warning">고조 (바다의 물이 늘어남) 경보</string>
     <string name="jma_warning_text_storm_surge_advisory">고조 (바다의 물이 늘어남) 주의보</string>
     <string name="jma_warning_text_thunderstorm_advisory">천둥 주의보</string>

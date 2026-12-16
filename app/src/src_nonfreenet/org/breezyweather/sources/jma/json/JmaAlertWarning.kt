@@ -20,6 +20,5 @@ import kotlinx.serialization.Serializable
 
 @Serializable
 data class JmaAlertWarning(
-    val code: String?,
-    val status: String?,
+    var class20Items: List<JmaAlertItem>? = null,
 )

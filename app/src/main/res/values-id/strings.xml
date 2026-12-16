@@ -375,6 +375,10 @@
     <string name="widget_style_symmetry">Simetri</string>
     <string name="action_delete">Hapus</string>
     <string name="action_save">Simpan</string>
+    <string name="jma_warning_text_instruction_emergency">Bahaya mengancam jiwa Anda   Segera selamatkan diri!</string>
+    <string name="jma_warning_text_instruction_urgent">Semua orang mengungsi dari tempat berbahaya</string>
+    <string name="jma_warning_text_instruction_warning">Lansia, dll. mengungsi dari tempat berbahaya</string>
+    <string name="jma_warning_text_instruction_advisory">Pastikan langkah evakuasi Anda sendiri</string>
     <string name="null_data_text">N/A</string>
     <string name="widget_style_tile">Ubin</string>
     <string name="common_weather_text_drizzle_heavy">Gerimis lebat</string>
@@ -622,6 +626,7 @@
     <string name="common_weather_text_dust">Debu</string>
     <string name="common_weather_text_dust_storm">Badai debu</string>
     <string name="jma_warning_text_heavy_rain_emergency">Peringatan khusus hujan deras</string>
+    <string name="jma_warning_text_heavy_rain_urgent">Peringatan darurat hujan deras</string>
     <string name="jma_warning_text_heavy_rain_warning">Peringatan hujan deras</string>
     <string name="jma_warning_text_heavy_rain_advisory">Pemberitahuan hujan deras</string>
     <string name="jma_warning_text_flood_warning">Peringatan banjir</string>
@@ -638,7 +643,12 @@
     <string name="jma_warning_text_high_wave_emergency">Peringatan khusus ombak tinggi</string>
     <string name="jma_warning_text_high_wave_warning">Peringatan ombak tinggi</string>
     <string name="jma_warning_text_high_wave_advisory">Pemberitahuan ombak tinggi</string>
+    <string name="jma_warning_text_landslide_emergency">Peringatan khusus tanah longsor</string>
+    <string name="jma_warning_text_landslide_urgent">Peringatan darurat tanah longsor</string>
+    <string name="jma_warning_text_landslide_warning">Peringatan tanah longsor</string>
+    <string name="jma_warning_text_landslide_advisory">Pemberitahuan tanah longsor</string>
     <string name="jma_warning_text_storm_surge_emergency">Peringatan khusus gelombang pasang</string>
+    <string name="jma_warning_text_storm_surge_urgent">Peringatan darurat gelombang pasang</string>
     <string name="jma_warning_text_storm_surge_warning">Peringatan gelombang pasang</string>
     <string name="jma_warning_text_storm_surge_advisory">Pemberitahuan gelombang pasang</string>
     <string name="jma_warning_text_thunderstorm_advisory">Pemberitahuan petir</string>
