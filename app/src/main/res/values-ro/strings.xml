@@ -195,8 +195,8 @@
     <string name="settings_color_light">Luminoasă</string>
     <string name="settings_color_grey">Gri</string>
     <string name="settings_color_dark">Întunecată</string>
-    <string name="settings_color_day_always">Întotdeauna ziua</string>
-    <string name="settings_color_night_always">Întotdeauna noaptea</string>
+    <string name="settings_color_day_always">Întotdeauna zi</string>
+    <string name="settings_color_night_always">Întotdeauna noapte</string>
     <string name="settings_none">Niciunul</string>
     <string name="settings_color_day_night">Zi / Noapte</string>
     <string name="widget_style_rectangle">Dreptunghi</string>
@@ -739,7 +739,7 @@
     <string name="pollen_details">Detalii polen</string>
     <string name="ephemeris_dawn_at">Zori la %s</string>
     <string name="ephemeris_dusk_at">Amurg la %s</string>
-    <string name="daytime_short">Zi</string>
+    <string name="daytime_short">Ziua</string>
     <string name="nighttime_short">Noaptea</string>
     <string name="nighttime_details">Începe seara și durează până în zorii zilei următoare</string>
     <string name="humidity_about">Despre umiditatea relativă</string>
