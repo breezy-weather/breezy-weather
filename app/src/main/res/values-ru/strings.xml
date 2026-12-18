@@ -508,7 +508,7 @@
     <string name="widget_custom_subtitle_keyword_caqi_description">Текущий индекс качества воздуха</string>
     <string name="widget_custom_subtitle_keyword_xaqi_description">Индекс качества воздуха на сегодня, завтра, …, 4 дня спустя</string>
     <string name="settings_weather_source_unavailable">%s (недоступно)</string>
-    <string name="settings_weather_source_freenet_disclaimer">Вы используете версию приложения Freenet. Переключитесь на версию Стандарт если вы желаете использовать не свободные источники.</string>
+    <string name="settings_weather_source_freenet_disclaimer">Вы используете Freenet-версию приложения. Переключитесь на версию Стандарт, если вы желаете использовать несвободные источники.</string>
     <string name="pollen_castanea">Каштан</string>
     <string name="pollen_plantaginaceae">Подорожник</string>
     <string name="pollen_platanus">Платан</string>
@@ -791,4 +791,5 @@
     <string name="settings_appearance_date_format">Формат даты</string>
     <string name="settings_appearance_date_format_description">Всегда следовать предпочтениям моего региона</string>
     <string name="settings_appearance_date_format_tip">Смените язык для изменения формата даты</string>
+    <string name="action_reset_to_default">Сброс до значений по умолчанию</string>
 </resources>
