@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="daily_today_short">Hnay</string>
-    <string name="ephemeris">Mặt trời &amp; mặt trăng</string>
+    <string name="ephemeris">Mặt Trời &amp; Mặt Trăng</string>
     <string name="pollen">Dị ứng phấn hoa</string>
     <string name="alerts">Cảnh báo</string>
     <string name="alerts_to_follow">Cảnh báo sắp tới, bấm vào đây để xem.</string>
@@ -15,7 +15,7 @@
     <string name="uv_index_8_10">Rất cao</string>
     <string name="wind_strength_10">Bão/Gió lốc dữ dội</string>
     <string name="uv_index">Chỉ số UV</string>
-    <string name="weather_source_accu_preference_hours_1">1 tiếng</string>
+    <string name="weather_source_accu_preference_hours_1">1 giờ</string>
     <string name="wind_strength_9">Gió lốc mạnh/Gió mạnh dữ dội</string>
     <string name="wind_strength_11">Bão rất mạnh</string>
     <string name="wind_strength_12">Bão cuồng phong</string>
@@ -27,7 +27,7 @@
     <string name="ephemeris_moon_phase_new_moon">Trăng non</string>
     <string name="ephemeris_sunrise_at">Mặt trời mọc lúc %s</string>
     <string name="action_preview">Xem trước</string>
-    <string name="location_swipe_to_delete">Bạn có thể vuốt sang phải để xóa vị trí này</string>
+    <string name="location_swipe_to_delete">Bạn có thể vuốt sang trái để xóa vị trí này</string>
     <string name="location_message_search_failed">Tìm kiếm vị trí thất bại</string>
     <string name="ephemeris_moon_phase_waxing_gibbous">Trăng khuyết đầu tháng</string>
     <string name="ephemeris_moon_phase_waning_gibbous">Trăng khuyết cuối tháng</string>
@@ -42,18 +42,16 @@
     <string name="weather_source_accu_preference_days_10">10 ngày</string>
     <string name="weather_source_accu_preference_days_15">15 ngày</string>
     <string name="setting_weather_source_accu_hours">Giờ</string>
-    <string name="weather_source_accu_preference_hours_12">12 tiếng</string>
+    <string name="weather_source_accu_preference_hours_12">12 giờ</string>
     <string name="action_add_new_location">Thêm vị trí mới</string>
     <string name="action_settings">Thiết đặt</string>
     <string name="location_message_list_cannot_be_empty">Danh sách vị trí không thể để trống</string>
     <string name="action_edit">Chỉnh sửa</string>
     <string name="dialog_permissions_location_background_title">Truy cập vị trí dưới nền</string>
     <string name="dialog_permissions_location_content">Để sử dụng tính năng này, bạn cần cấp cho ứng dụng quyền truy cập vào vị trí hiện tại của bạn. Vị trí này sẽ chỉ được chia sẻ với các nguồn thời tiết đã chọn. Nếu bạn đổi ý, bạn có thể hủy quy trình và thêm vị trí cố định theo cách thủ công.</string>
-    <string name="dialog_permissions_location_background_content">Để cho phép làm mới thời tiết ở chế độ nền cho vị trí hiện tại gần đây nhất mà Android biết, bạn cần đặt quyền vị trí thành “Cho phép mọi lúc”. Nếu không, thời tiết sẽ được làm mới dựa trên tọa độ mới nhất được lấy ở chế độ nền, có thể đã lỗi thời.</string>
+    <string name="dialog_permissions_location_background_content">Để cho phép làm mới thời tiết ở chế độ nền cho vị trí hiện tại gần đây nhất mà Android biết, bạn cần đặt quyền vị trí thành “Cho phép mọi lúc”. Nếu không, thời tiết sẽ được làm mới dựa trên tọa độ mới nhất được lấy khi mở ứng dụng, có thể đã lỗi thời.</string>
     <string name="message_network_unavailable">Mạng không khả dụng</string>
-    <string name="widget_custom_subtitle_explanation">Bạn có thể nhập vào bất cứ thứ gì, nhưng hãy chú ý đến chiều dài của tin nhắn. Nếu bạn muốn trích dẫn dữ liệu thời tiết, hãy dùng $ để xem từ khóa tương ứng.
-\n
-\nVí dụ, “Thời tiết hiện tại là: $cw$.” sẽ được hiển thị như “Thời tiết hiện tại là: Ngày Trong.”.</string>
+    <string name="widget_custom_subtitle_explanation">Bạn có thể nhập vào bất cứ thứ gì, nhưng hãy chú ý đến chiều dài của tin nhắn. Nếu bạn muốn trích dẫn dữ liệu thời tiết, hãy dùng $ để xem từ khóa tương ứng. \n \nVí dụ, “Thời tiết hiện tại là: $cw$.” sẽ được hiển thị như “Thời tiết hiện tại là: Trời Trong.”.</string>
     <string name="widget_custom_subtitle_keyword_cps_description">Áp suất hiện tại</string>
     <string name="widget_custom_subtitle_keyword_ctd_description">Nhiệt độ hiện tại (°)</string>
     <string name="widget_custom_subtitle_keyword_cuv_description">Chỉ số UV hiện tại</string>
@@ -80,7 +78,7 @@
     <string name="settings_background_updates_section_troubleshoot">Sửa lỗi</string>
     <string name="settings_location_access_background_summaryOff">Vui lòng bật “Cho phép mọi lúc” để có thể làm mới dưới nền cho vị trí hiện tại của bạn.</string>
     <string name="settings_location_access_precise_summaryOff">Bật “Sử dụng vị trí chính xác” nếu bạn gặp vấn đề lấy vị trí.</string>
-    <string name="settings_source_default_value">Gốc (Chưa thay đổi)</string>
+    <string name="settings_source_default_value">Mặc định (không đổi)</string>
     <string name="settings_weather_sources">Nguồn cung cấp thời tiết</string>
     <string name="settings_icon_packs_weather_icon_dark">Biểu tượng tối</string>
     <string name="settings_icon_packs_get_more">Lấy thêm</string>
@@ -102,9 +100,9 @@
     <string name="air_quality_level_4_description">Sự ảnh hưởng tới sức khỏe có thể cảm thấy ngay lập tức bởi các nhóm nhạy cảm. Những cá nhân khỏe mạnh có thể bị khó thở và kích thích cổ họng với sự tiếp xúc kéo dài. Hạn chế hoạt động ngoài trời.</string>
     <string name="air_quality_level_2_description">Chất lượng không khí nhìn chung ở mức chấp nhận được đối với hầu hết mọi người. Tuy nhiên, các nhóm nhạy cảm có thể gặp các triệu chứng từ nhẹ đến vừa phải khi tiếp xúc lâu dài.</string>
     <string name="air_quality_level_5">Rất có hại</string>
-    <string name="air_quality_level_5_description">Sự ảnh hưởng tới sức khỏe sẽ được cảm nhận ngay lập tức bởi các nhóm nhạy cảm và nên tránh hoạt động ngoài trời. Những cá nhân khỏe mạnh có thể trải qua khó thở và kích thích cổ họng, coi như ở trong nhà và tái tạo hoạt động ngoài trời.</string>
+    <string name="air_quality_level_5_description">Sự ảnh hưởng tới sức khỏe sẽ được cảm nhận ngay lập tức bởi các nhóm nhạy cảm và nên tránh hoạt động ngoài trời. Những cá nhân khỏe mạnh có thể trải qua khó thở và kích thích cổ họng, nên ở trong nhà và dời lại các hoạt động ngoài trời.</string>
     <string name="air_quality_level_6">Nguy hiểm</string>
-    <string name="air_quality_level_6_description">Bất kỳ sự tiếp xúc nào với không khí, thậm chí trong vài phút, có thể dẫn đến hiệu ứng sức khỏe nghiêm trọng với mọi người. Tránh hoạt động ngoài trời.</string>
+    <string name="air_quality_level_6_description">Bất kỳ sự tiếp xúc nào với không khí, thậm chí trong vài phút, có thể ảnh hưởng nghiêm trọng đến sức khỏe của mọi người.</string>
     <string name="air_quality_pm25_voice">PM hai chấm năm</string>
     <string name="air_quality_pm10_voice">PM mười</string>
     <string name="air_quality_so2_voice">Lưu huỳnh điôxít</string>
@@ -135,7 +133,7 @@
     <string name="common_weather_text_snow">Tuyết rơi</string>
     <string name="weather_kind_hail">Mưa đá</string>
     <string name="common_weather_text_fog">Sương mù</string>
-    <string name="weather_kind_haze">Sương mù</string>
+    <string name="weather_kind_haze">Sương mờ</string>
     <string name="weather_kind_thunder">Sấm</string>
     <string name="weather_kind_thunderstorm">Giông bão</string>
     <string name="weather_kind_wind">Gió</string>
@@ -145,7 +143,7 @@
     <string name="weather_api_unauthorized_title">Không thể cấp phép truy cập API</string>
     <string name="weather_api_key_required_missing_content">Để sử dụng nguồn này, bạn cần phải cung cấp một khóa API.</string>
     <string name="setting_weather_source_accu_days">Ngày</string>
-    <string name="weather_source_accu_preference_hours_24">24 tiếng</string>
+    <string name="weather_source_accu_preference_hours_24">24 giờ</string>
     <string name="weather_source_accu_preference_hours_72">72 giờ</string>
     <string name="weather_source_accu_preference_hours_120">120 giờ</string>
     <string name="weather_source_accu_preference_hours_240">240 giờ</string>
@@ -290,7 +288,7 @@
     <string name="temperature_feels_like_with_unit">Cảm giác như %s</string>
     <string name="temperature_wind_chill">Gió lạnh</string>
     <string name="temperature_apparent">Nhiệt độ cảm nhận</string>
-    <string name="temperature_degree_day">Nhiệt độ ban ngày</string>
+    <string name="temperature_degree_day">Độ-ngày</string>
     <string name="precipitation">Lượng mưa</string>
     <string name="precipitation_duration">Thời gian mưa</string>
     <string name="precipitation_thunderstorm">Mưa dông</string>
@@ -302,7 +300,7 @@
     <string name="precipitation_none">Không có mưa</string>
     <string name="precipitation_between_time">Mưa từ %1$s đến %2$s</string>
     <string name="wind">Gió</string>
-    <string name="wind_direction_variable">Biến số</string>
+    <string name="wind_direction_variable">Thay đổi</string>
     <string name="wind_direction_N_short">B</string>
     <string name="wind_direction_NE_short">ĐB</string>
     <string name="wind_direction_E_short">Đ</string>
@@ -316,7 +314,7 @@
     <string name="wind_strength_4">Gió vừa phải</string>
     <string name="wind_strength_5">Gió mạnh vừa phải</string>
     <string name="wind_strength_6">Gió khá mạnh</string>
-    <string name="settings_modules_summary">Đặt hình nền, thiết lập tiện ích đã sử dụng, tiện ích thông báo,</string>
+    <string name="settings_modules_summary">Tiện ích, tiện ích thông báo, hình nền, chia sẻ dữ liệu với ứng dụng khác</string>
     <string name="settings_modules_week_icon_mode_title">Biểu tượng để hiển thị ở kiểu xem theo tuần</string>
     <string name="settings_modules_monochrome_icons_title">Biểu tượng đơn sắc</string>
     <string name="settings_modules_configure_widget_summary">Thiết lập tiện ích này</string>
@@ -324,9 +322,9 @@
     <string name="settings_modules_notification_persistent_switch">Khóa</string>
     <string name="settings_modules_notification_style_title">Kiểu thông báo</string>
     <string name="settings_debug">Gỡ lỗi</string>
-    <string name="settings_debug_summary">Nhật kí sự cố</string>
-    <string name="settings_debug_dump_crash_logs_title">Chia sẻ nhật kí sự cố</string>
-    <string name="settings_debug_dump_crash_logs_summary">Lưu nhật kí lỗi vào một tệp để chia sẻ với nhà phát triển</string>
+    <string name="settings_debug_summary">Nhật ký sự cố</string>
+    <string name="settings_debug_dump_crash_logs_title">Chia sẻ nhật ký sự cố</string>
+    <string name="settings_debug_dump_crash_logs_summary">Lưu nhật ký lỗi vào một tệp để chia sẻ với nhà phát triển</string>
     <string name="settings_changes_apply_after_restart">Thay đổi sẽ được áp dụng sau khi khởi động lại</string>
     <string name="settings_item_delete">Xóa thành phần này</string>
     <string name="settings_enabled">Đã bật</string>
@@ -344,7 +342,7 @@
     <string name="about_contributors">Người đóng góp</string>
     <string name="about_translators">Người biên dịch</string>
     <string name="about_contribution_WangDaYeeeeee">Nhà phát triển của dự án Geometric Weather gốc</string>
-    <string name="common_weather_text_mostly_clear">Chủ yếu trong</string>
+    <string name="common_weather_text_mostly_clear">Ít mây</string>
     <string name="openmeteo_weather_text_thunderstorm_slight_or_moderate">Dông nhẹ hoặc vừa phải</string>
     <string name="openmeteo_weather_text_thunderstorm_with_slight_hail">Dông kèm theo mưa đá nhẹ</string>
     <string name="openmeteo_weather_text_thunderstorm_with_heavy_hail">Dông kèm theo mưa đá nặng</string>
@@ -377,7 +375,7 @@
     <string name="settings_modules">Tiện ích &amp; Hình nền động</string>
     <string name="location_message_reverse_geocoding_failed">Nguồn cung cấp thời tiết không tìm được vị trí chính xác</string>
     <string name="action_undo">Hoàn tác</string>
-    <string name="openmeteo_weather_text_depositing_rime_fog">Lắng đọng sương mù</string>
+    <string name="openmeteo_weather_text_depositing_rime_fog">Sương mù đóng băng</string>
     <string name="air_quality_o3_full">Ôzôn tầng mặt (%s)</string>
     <string name="air_quality_no2_full">Nitơ điôxít (%s)</string>
     <string name="air_quality_so2_full">Lưu huỳnh điôxít (%s)</string>
@@ -387,7 +385,7 @@
     <string name="air_quality_index">Chỉ số chất lượng không khí</string>
     <string name="dialog_permissions_notification_title">Theo kịp thông tin</string>
     <string name="dialog_permissions_notification_content">Bấm vào đây để bật thông báo về cảnh báo thời tiết, hoặc quyết định sau trong Thiết đặt.</string>
-    <string name="notification_style_native">Tự nhiên</string>
+    <string name="notification_style_native">Hệ thống</string>
     <string name="notification_style_cities">Các thành phố</string>
     <string name="location_search_no_results">%1$s không thể tìm %2$s</string>
     <string name="settings_background_updates_refresh_skip_when_battery_low">Bỏ qua khi pin yếu</string>
@@ -400,12 +398,12 @@
     <string name="air_quality_pm25">PM2.5</string>
     <string name="air_quality_pm10">PM10</string>
     <string name="widget_style_nano">Nano</string>
-    <string name="widget_clock_font_sans_serif_black">Sans Serif Đen</string>
-    <string name="widget_clock_font_sans_serif_light">Sans Serif Nhẹ</string>
+    <string name="widget_clock_font_sans_serif_black">Sans Serif Siêu đậm</string>
+    <string name="widget_clock_font_sans_serif_light">Sans Serif Mảnh</string>
     <string name="settings_background_updates_worker_info_summary">Lần chạy cuối cùng: %s</string>
     <string name="settings_source_api_key">Khóa API</string>
-    <string name="temperature_degree_day_cooling">Nhiệt độ nguội ban ngày</string>
-    <string name="temperature_degree_day_heating">Nhiệt độ nóng ban ngày</string>
+    <string name="temperature_degree_day_cooling">Độ-ngày làm mát</string>
+    <string name="temperature_degree_day_heating">Độ-ngày sưởi ấm</string>
     <string name="location_service_native">API gốc</string>
     <string name="null_data_text">N/A</string>
     <string name="settings_weather_source_portal">Cổng thông tin</string>
@@ -427,7 +425,7 @@
     <string name="settings_weather_sources_per_location_summary">Tùy chỉnh nguồn dữ liệu thời tiết được sử dụng cho vị trí này</string>
     <string name="about_privacy_policy">Chính sách riêng tư</string>
     <string name="about_contact">Liên hệ</string>
-    <string name="about_dependencies">Các sự lệ thuộc</string>
+    <string name="about_dependencies">Thư viện phụ thuộc</string>
     <string name="widget_clock_font_analog">Analog</string>
     <string name="common_weather_text_rain_freezing_heavy">Mưa lạnh buốt giá</string>
     <string name="common_weather_text_rain_snow_mixed_heavy">Mưa lớn và tuyết trộn lẫn</string>
@@ -439,7 +437,7 @@
     <string name="common_weather_text_rain_light">Mưa nhỏ</string>
     <string name="common_weather_text_rain_moderate">Mưa vừa</string>
     <string name="common_weather_text_rain_heavy">Mưa nặng hạt</string>
-    <string name="common_weather_text_rain_showers">Mưa đám mây</string>
+    <string name="common_weather_text_rain_showers">Mưa rào</string>
     <string name="common_weather_text_drizzle_freezing_heavy">Mưa phùn lạnh buốt</string>
     <string name="common_weather_text_drizzle_freezing_light">Mưa phùn nhẹ đóng băng</string>
     <string name="common_weather_text_drizzle_freezing">Mưa phùn lạnh giá</string>
@@ -452,10 +450,10 @@
     <string name="settings_modules_broadcast_send_data_title">Gửi dữ liệu thời tiết cho %s</string>
     <string name="about_contribution_designer">Người thiết kế logo</string>
     <string name="common_weather_text_rain_showers_moderate">Mưa rào vừa phải</string>
-    <string name="temperature_normals">Nhiệt độ bình thường</string>
-    <string name="temperature_normal_short">Bình thường</string>
+    <string name="temperature_normals">Nhiệt độ chuẩn</string>
+    <string name="temperature_normal_short">Chuẩn</string>
     <string name="temperature_average_short">T.bình</string>
-    <string name="settings_appearance_dark_mode_locations_title">Chế độ Ngày / Đêm cho vị trí</string>
+    <string name="settings_appearance_dark_mode_locations_title">Chế độ tối theo vị trí</string>
     <string name="common_weather_text_rain_showers_heavy">Mưa rào nặng hạt</string>
     <string name="common_weather_text_rain_freezing">Mưa lạnh</string>
     <string name="common_weather_text_rain_freezing_light">Mưa lạnh nhẹ</string>
@@ -468,12 +466,12 @@
     <string name="common_weather_text_rain_snow_mixed">Mưa và tuyết trộn lẫn</string>
     <string name="common_weather_text_rain_snow_mixed_light">Mưa nhẹ và tuyết xen kẽ</string>
     <string name="settings_color_app">Tự động</string>
-    <string name="settings_debug_dump_crash_logs_saved">Nhật lí sự cố đã lưu</string>
+    <string name="settings_debug_dump_crash_logs_saved">Nhật ký sự cố đã lưu</string>
     <string name="settings_debug_dump_crash_logs_tap_to_open">Bấm để mở</string>
-    <string name="notification_channel_crash_logs">Nhật kí sự cố</string>
+    <string name="notification_channel_crash_logs">Lưu nhật ký</string>
     <string name="settings_unavailable_no_background_updates">Không có sẵn, trước tiên hãy bật cập nhật nền</string>
     <string name="notification_precipitation_starting">Sắp có mưa</string>
-    <string name="notification_precipitation_continuing">Sự kết tủa</string>
+    <string name="notification_precipitation_continuing">Đang có mưa</string>
     <string name="notification_precipitation_starting_desc">Dự kiến bắt đầu lúc %s</string>
     <string name="notification_precipitation_continuing_desc">Dự kiến sẽ tiếp tục cho đến ít nhất %s</string>
     <string name="notification_precipitation_stopping">Lượng mưa sắp ngừng rơi</string>
@@ -497,9 +495,9 @@
     <string name="alert">Báo động</string>
     <string name="widget_custom_subtitle_keyword_xpis_description">Tổng hợp chỉ số phấn hoa hôm nay, ngày mai,…, 4 ngày sau</string>
     <string name="dialog_time_picker_select_time">Chọn thời gian</string>
-    <string name="dialog_time_picker_input_time">Thời gian đầu vào</string>
-    <string name="dialog_time_picker_toggle_touch_input_voice">Chuyển sang Đầu vào chạm</string>
-    <string name="dialog_time_picker_toggle_text_input_voice">Chuyển sang Đầu vào văn bản</string>
+    <string name="dialog_time_picker_input_time">Nhập thời gian</string>
+    <string name="dialog_time_picker_toggle_touch_input_voice">Chuyển sang chọn bằng chạm</string>
+    <string name="dialog_time_picker_toggle_text_input_voice">Chuyển sang nhập văn bản</string>
     <string name="widget_label_hide_alternate_calendar">Ẩn lịch thay thế</string>
     <string name="settings_modules_broadcast_title">Chia sẻ dữ liệu</string>
     <string name="settings_appearance_calendar_title">Lịch thay thế</string>
@@ -527,7 +525,7 @@
     <string name="location_delete_location_dialog_message">Bạn sắp xóa “%s” khỏi danh sách các vị trí đã lưu của mình.</string>
     <string name="message_server_unavailable_title">Máy chủ không có sẵn</string>
     <string name="action_confirm">Xác nhận</string>
-    <string name="settings_weather_source_freenet_disclaimer">Có nhiều nguồn thời tiết hơn từ các phiên bản khác của ứng dụng. Nhấn vào đây để tìm hiểu thêm.</string>
+    <string name="settings_weather_source_freenet_disclaimer">Bạn đang sử dụng phiên bản Freenet của ứng dụng. Hãy chuyển sang phiên bản Standard nếu bạn muốn sử dụng các dịch vụ mạng độc quyền.</string>
     <string name="widget_custom_subtitle_keyword_xaqi_description">Chỉ số chất lượng không khí hôm nay, ngày mai, …, 4 ngày sau</string>
     <string name="action_edit_location">Chỉnh sửa vị trí này</string>
     <string name="message_server_unavailable_content">Đây thường là một lỗi tạm thời. Nếu lỗi vẫn tiếp diễn, vui lòng báo cáo sự cố trên GitHub.</string>
@@ -543,7 +541,7 @@
     <string name="pollen_rumex">Cây rau chua</string>
     <string name="pollen_salix">Cây liễu</string>
     <string name="pollen_tilia">Cây đoạn</string>
-    <string name="pollen_urticaceae">Cây tầm ma/Pellitory</string>
+    <string name="pollen_urticaceae">Cây tầm ma/cỏ tường</string>
     <string name="pollen_platanus">Cây huyền linh</string>
     <string name="settings_weather_source_open_meteo_weather_models_seamless_description">Kết hợp tất cả các mô hình thời tiết từ nhà cung cấp này thành một dự đoán liền mạch</string>
     <string name="precipitation_intensity_medium">Vừa</string>
@@ -678,11 +676,11 @@
     <string name="weather_source_continent_north_america">Bắc Mỹ</string>
     <string name="air_quality_pm25_about">Về bụi mịn (%s)</string>
     <string name="air_quality_pm25_index">Thang chỉ số chất lượng không khí (%s)</string>
-    <string name="air_quality_pm10_full">Bụi có thể hít vào (%s)</string>
+    <string name="air_quality_pm10_full">Bụi có thể hít vào (&lt; %s)</string>
     <string name="air_quality_pm10_about">Về bụi mịn có thể hít vào (%s)</string>
     <string name="air_quality_pm10_index">Thang chỉ số chất lượng không khí (%s)</string>
     <string name="air_quality_pm_sources">Các nguồn chính bao gồm quá trình đốt cháy (ví dụ: nhà máy điện, hệ thống sưởi trong nhà, khí thải ô tô, cháy rừng), quá trình cơ học (ví dụ: xây dựng, bụi khoáng, nông nghiệp) và các hạt sinh học (ví dụ: phấn hoa, nấm mốc, vi khuẩn, vi rút).</string>
-    <string name="air_quality_so2_about">Về Lưu huỳnh điôxít (%s)</string>
+    <string name="air_quality_so2_about">Về lưu huỳnh điôxít (%s)</string>
     <string name="air_quality_so2_index">Thang chỉ số chất lượng không khí (%s)</string>
     <string name="air_quality_short">C.lượng K.khí</string>
     <string name="clock">Đồng hồ</string>
@@ -694,7 +692,7 @@
     <string name="ephemeris_moon">Mặt Trăng</string>
     <string name="ephemeris_about">Về thời gian mọc và lặn</string>
     <string name="ephemeris_about_rise">Thời điểm mọc là khi toàn bộ Mặt Trời hoặc Mặt Trăng xuất hiện trên đường chân trời.</string>
-    <string name="ephemeris_about_set">Thời điểm lặng là khi toàn bộ Mặt Trời hoặc Mặt Trăng biến mất phía dưới đường chân trời.</string>
+    <string name="ephemeris_about_set">Thời điểm lặn là là khi toàn bộ Mặt Trời hoặc Mặt Trăng biến mất phía dưới đường chân trời.</string>
     <string name="daily_summary">Tổng quan trong ngày</string>
     <string name="chart_no_daily_data">Không có dữ liệu.</string>
     <string name="chart_no_hourly_data">Không có dữ liệu theo giờ.</string>
@@ -781,9 +779,9 @@
     <string name="pollen_juniperus">Bách xù</string>
     <string name="pollen_picea">Vân sam</string>
     <string name="pollen_pinus">Thông</string>
-    <string name="pollen_ulmus">Ulmus</string>
-    <string name="ephemeris_dawn_at">Mặt trời mọc</string>
-    <string name="ephemeris_dusk_at">Mặt trời lặn</string>
+    <string name="pollen_ulmus">Cây du</string>
+    <string name="ephemeris_dawn_at">Bình minh lúc %s</string>
+    <string name="ephemeris_dusk_at">Hoàng hôn lúc %s</string>
     <string name="daytime_short">Ngày</string>
     <string name="nighttime_short">Đêm</string>
     <string name="humidity_about">Về độ ẩm tương đối</string>
@@ -799,7 +797,7 @@
     <string name="visibility_about">Về tầm nhìn</string>
     <string name="visibility_about_description">Tầm nhìn chỉ khoảng cách nhìn rõ vật như tòa nhà hay đồi, núi. Tầm nhìn có thể bị ảnh hưởng bởi lượng mưa, khói bụi hay sương mù.</string>
     <string name="visibility_from_to_number">%1$s đến %2$s</string>
-    <string name="visibility_good">xa</string>
+    <string name="visibility_good">Tốt</string>
     <string name="cloud_cover_from_to_number">%1$s đến %2$s</string>
     <string name="message_source_non_free_network_title">Để sử dụng nguồn này cần phiên bản Standard của ứng dụng</string>
     <string name="message_please_wait_refresh">Vui lòng chờ cập nhật dữ liệu mới</string>
@@ -816,4 +814,12 @@
     <string name="content_provider_permission_label">Đọc dữ liệu của Breezy Weather</string>
     <string name="nighttime_details">Kéo dài từ tối đến bình minh</string>
     <string name="message_incompatible_times_content">Vui lòng đổi nguồn cung cấp dữ liệu thời tiết hoặc chất lượng không khí để đồng nhất thời gian giữa các nguồn.</string>
+    <string name="common_weather_text_mostly_cloudy">Nhiều mây</string>
+    <string name="visibility_scale">Thang tầm nhìn xa</string>
+    <string name="visibility_from_to_description">%1$s đến %2$s</string>
+    <string name="visibility_very_poor">Rất kém</string>
+    <string name="visibility_poor">Kém</string>
+    <string name="visibility_moderate">Trung bình</string>
+    <string name="visibility_clear">Rõ</string>
+    <string name="visibility_perfectly_clear">Rất rõ</string>
 </resources>
