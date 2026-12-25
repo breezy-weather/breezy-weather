@@ -1,0 +1,45 @@
+Breezy Weather l’è un app de meteo in Material 3 Expressive, gratis e a sorjent libera con visualizazion ben pensade, prevision suportive, condizion meteo in temp real, qualitaa de l’aria, polverina dei arbor, avis, da plussee de 50 font meteorolojege come NWS, Met Office UK, Met Éireann, ECCC e Open-Meteo.
+
+<b>Funzion</b>
+
+- Prevision orarie e diarie fina i 16 dì
+- Precipitazion per l’ora qe vegn
+- Condizion meteo in temp real
+- Qualitaa de l’aria, allergïe e olter informazion
+- Avis per meteo invers e precipitazion
+- Condivision dei daits con oltre app
+
+<b>Design</b>
+
+- Material 3 Expressive
+- Grafeg a 24 ore detaiads
+- Manera fosca otomatega
+- Paqets de figurete personai
+- Gran cerna de widgets
+- Fond animad
+
+<b>Font</b>
+
+- Libere : Open-Meteo, ANAM-BF, Bright Sky (DWD), DCCMS, DMN, DWR, EMI, FOSS Public Alert Server, GMet, IGEBU, INM, KNMI, Mali-Météo, Météo Benin, Météo Tchad, Météo Togo, Mettelsat, MSD, Pirate Weather, SMA (Seychelles), SMA (Sudan), SSMS
+- Minga libere (ciapade mìa denter ind i version _freenet) : AccuWeather, AEMET, Atmo Auvergne-Rhône-Alpes, Atmo France, ATMO GrandEst, Atmo Hauts-de-France, AtmoSud, Baidu IP location, BMD, BMKG, CWA, DMI, ECCC, EKUK, EPD (Hong Kong), GeoNames, GeoSphere AT, HERE, HKO, Ilmateenistus, IMD, IMS, IP.SB, IPMA, LHMT, LVĢMC, JMA, MET Éireann, MET Norway, Met Office UK, Meteo AM, Météo-France, MeteoLux, MGM, Mixed China sources, NAMEM, NCDR, NCEI, NLSC, NWS, OpenWeather, PAGASA, SMG, Veðurstofa Íslands, WMO Severe Weather
+
+<b>Permess</b>
+
+Mandatori :
+
+- Red (ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, INTERNET) : per cercar informazion meteo sul internet
+
+Facoltativ :
+
+- Servizi background (RECEIVE_BOOT_COMPLETED, WAKE_LOCK, SET_ALARM, FOREGROUND_SERVICE, FOREGROUND_SERVICE_DATA_SYNC, FOREGROUND_SERVICE_SPECIAL_USE) : atualizazion meteo in background
+- Lassa perd i otimizazion per la pila (REQUEST_IGNORE_BATTERY_OPTIMIZATIONS) : vuta a far mìa copar la app su un quai aparecc
+- Spediss notifege (POST_NOTIFICATIONS) : avis, precipitazion, meteo incœ/doman, widget-notifega, atualizazion, etc
+- Localizazion (ACCESS_COARSE_LOCATION, ACCESS_FINE_LOCATION, ACCESS_BACKGROUND_LOCATION) : per far vider el temp ind el to sit
+- Arqivi (READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE) : vuta a impientar i widget su d’un quai aparecc
+- Tile (EXPAND_STATUS_BAR) : fa pizar l’app dei impostazion svelte
+
+<b>Dreits de licenza</b>
+
+- GNU Lesser General Public License v3.0
+- This License does not grant any rights in the trademarks, service marks, or logos of any Contributor.
+- Misrepresentation of the origin of that material is prohibited, and modified versions of such material must be marked in reasonable ways as different from the original version.
