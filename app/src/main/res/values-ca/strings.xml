@@ -621,7 +621,7 @@
     <string name="air_quality_index_short">IQA</string>
     <string name="air_quality_index_about">Quant a l’índex de qualitat de l’aire</string>
     <string name="air_quality_index_about_description_1">L’índex de qualitat de l’aire (IQA) és una escala dissenyada per ajudar-vos a entendre com de contaminat està l’aire en un àrea particular i els riscs potencials a la vostra salut.</string>
-    <string name="air_quality_index_about_description_2">L’escala utilitzada en esta aplicació es basa en les recomanacions la de OMS més que en regulacions locals, per tal de tindre categories amb sentit i comparar més fàcil els nivells de pol·lució entre països.</string>
+    <string name="air_quality_index_about_description_2">L\'escala utilitzada en aquesta aplicació es basa en les recomanacions de l\'Organització Mundial de la Salut, en lloc de la normativa local, per tal de disposar de categories significatives i facilitar la comparació dels nivells de contaminació entre països.</string>
     <string name="air_quality_index_scale">Escala de l’índex de qualitat de l’aire</string>
     <string name="air_quality_index_harmless_exposure">Exposició inofensiva</string>
     <string name="air_quality_level_1_harmless_exposure">&gt; 1 any</string>
@@ -792,4 +792,7 @@
     <string name="settings_source_api_key_invalid">El valor no està en el format esperat</string>
     <string name="settings_main_background_title">Fons basat en el temps</string>
     <string name="action_reset_to_default">Reinicia als valors per defecte</string>
+    <string name="settings_appearance_date_format">Format de la data</string>
+    <string name="settings_appearance_date_format_description">Segueix sempre la preferència regional</string>
+    <string name="settings_appearance_date_format_tip">Canvieu l\'idioma per canviar el format de la data</string>
 </resources>
