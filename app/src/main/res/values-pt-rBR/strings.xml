@@ -845,4 +845,7 @@
     <string name="settings_main_background_title">Plano de fundo baseado no clima</string>
     <string name="settings_weather_source_no_longer_exists">%s (não existe mais)</string>
     <string name="action_reset_to_default">Redefinir para valores padrão</string>
+    <string name="settings_appearance_date_format">Formato da data</string>
+    <string name="settings_appearance_date_format_description">Sempre segue sua preferência regional</string>
+    <string name="settings_appearance_date_format_tip">Altere seu idioma para alterar o formato da data</string>
 </resources>
