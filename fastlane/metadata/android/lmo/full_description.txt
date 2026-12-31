@@ -1,4 +1,4 @@
-Breezy Weather l’è un app de meteo in Material 3 Expressive, gratis e a sorjent libera con visualizazion ben pensade, prevision suportive, condizion meteo in temp real, qualitaa de l’aria, polverina dei arbor, avis, da plussee de 50 font meteorolojege come NWS, Met Office UK, Met Éireann, ECCC e Open-Meteo.
+Breezy Weather l’è un app de meteo in Material 3 Expressive, gratis e a sorjent libera con visualizazion ben pensade, prevision suportive, condizion meteo in temp real, qualitaa de l’aria, polverina dei arbor, avis, da plussee de 50 font meteorolojege come Meteo AM e Open-Meteo.
 
 <b>Funzion</b>
 
