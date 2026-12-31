@@ -325,7 +325,7 @@
     <string name="temperature_normals_deviation_explanation_maximum">Desviación da temperatura máxima media en %s para esta localización</string>
     <string name="temperature_normals_deviation_explanation_minimum">Desviación da temperatura mínima media en %s para esta localización</string>
     <string name="wind_speed_about">En canto á velocidade do vento e os refachos</string>
-    <string name="wind_speed_about_description">A velocidade do vento mídese calculando a media das velocidades do vento durante un período de tempo. As refachos son vagas súbitas de vento que normalmente duran menos de 20 segundos.</string>
+    <string name="wind_speed_about_description">A velocidade do vento mídese facendo a media das velocidades do vento durante un período de tempo. As refachas son rachas repentinas de vento que normalmente duran menos de 20 segundos.</string>
     <string name="wind_gusts_short">Refachos</string>
     <string name="wind_origin">Orixe: %s</string>
     <string name="wind_strength_scale">Escala Beaufort</string>
