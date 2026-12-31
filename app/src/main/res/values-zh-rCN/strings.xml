@@ -740,7 +740,7 @@
     <string name="temperature_degree_day_heating_explanation">用于估算供暖能源需求的室外温度与参考舒适温度之差</string>
     <string name="temperature_degree_day_cooling_explanation">用于估算冷却能源需求的室外温度与参考舒适温度之差</string>
     <string name="wind_speed_about">关于风速和阵风</string>
-    <string name="wind_speed_about_description">风速按一段时间内的平均风速衡量。阵风指突然刮起的大风，通常持续不到 20 秒。</string>
+    <string name="wind_speed_about_description">风速按一段时间内的平均风速衡量。狂风指突然刮起的大风，通常持续不到 20 秒。</string>
     <string name="wind_gusts_short">阵风</string>
     <string name="wind_strength_scale">蒲福风级</string>
     <string name="uv_index_about">关于紫外线指数（UV Index）</string>
