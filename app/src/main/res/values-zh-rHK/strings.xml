@@ -725,7 +725,7 @@
     <string name="temperature_degree_day_heating_explanation">室外氣溫與舒適溫度參考值的差異，用來估計加熱所需之能源需求</string>
     <string name="temperature_degree_day_cooling_explanation">室外氣溫與舒適溫度參考值的差異，用來估計冷卻所需之能源需求</string>
     <string name="wind_speed_about">關於風速與陣風</string>
-    <string name="wind_speed_about_description">風速是指一段時間內觀測到風速的平均值，而陣風則是指突然颳起的大風，通常持續不到 20 秒。</string>
+    <string name="wind_speed_about_description">風速是指一段時間內觀測到風速的平均值，而陣風則是指突然颳起的大風，通常持續不到 20 秒。</string>
     <string name="wind_gusts_short">陣風</string>
     <string name="wind_strength_scale">蒲福氏風級</string>
     <string name="uv_index_about">關於紫外線指數</string>
@@ -864,4 +864,7 @@
     <string name="settings_source_api_key_invalid">格式不符</string>
     <string name="message_please_wait_refresh">請等待更新完成</string>
     <string name="settings_main_background_title">天氣為本的背景</string>
+    <string name="action_reset_to_default">重設為預設值</string>
+    <string name="settings_weather_source_no_longer_exists">%s（不再存在）</string>
+    <string name="settings_appearance_date_format">日期格式</string>
 </resources>

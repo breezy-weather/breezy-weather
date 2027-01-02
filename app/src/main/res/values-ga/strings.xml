@@ -639,7 +639,7 @@
     <string name="temperature_degree_day_heating_explanation">An difríocht idir an teocht lasmuigh agus teocht chompordach tagartha a úsáidtear chun riachtanais fuinnimh téimh a mheas</string>
     <string name="temperature_degree_day_cooling_explanation">An difríocht idir an teocht lasmuigh agus an teocht chompordach tagartha a úsáidtear chun riachtanais fuinnimh fuaraithe a mheas</string>
     <string name="wind_speed_about">Maidir le luas na gaoithe agus gustanna</string>
-    <string name="wind_speed_about_description">Tomhaistear luas na gaoithe trí mheánluas na gaoithe a ríomh thar thréimhse ama. Is pléascanna tobann gaoithe iad gustanna a mhaireann faoi bhun 20 soicind de ghnáth.</string>
+    <string name="wind_speed_about_description">Tomhaistear luas na gaoithe trí mheánluas na gaoithe thar thréimhse ama a ríomh. Is pléascanna tobanna gaoithe iad gaotha gasta, a mhaireann de ghnáth níos lú ná 20 soicind.</string>
     <string name="uv_index_about">Maidir le hinnéacs UV</string>
     <string name="uv_index_scale">Scála innéacs UV</string>
     <string name="air_quality_index_short">Innéacs Cáilíochta Aeir</string>

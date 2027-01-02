@@ -1,3 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <plurals name="notification_update_error">
+        <item quantity="zero">Methodd %1$d diweddariad</item>
+        <item quantity="one">Methodd %1$d diweddariad</item>
+        <item quantity="two">Methodd %1$d diweddariad</item>
+        <item quantity="few">Methodd %1$d diweddariad</item>
+        <item quantity="many">Methodd %1$d diweddariad</item>
+        <item quantity="other">Methodd %1$d diweddariad</item>
+    </plurals>
 </resources>
